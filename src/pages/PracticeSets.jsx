@@ -21,11 +21,10 @@ export default function PracticeSets() {
     if (!sets) return []
     const m = new Map()
     for (const s of sets) {
-      const key = `${s.class}|${s.subject}`
-      if (!m.has(key)) m.set(key, { class: s.class, subject: s.subject, sets: [] })
-      m.get(key).sets.push(s)
+      if (!m.has(s.class)) m.set(s.class, { class: s.class, sets: [] })
+      m.get(s.class).sets.push(s)
     }
-    return [...m.values()].sort((a, b) => a.class - b.class || (a.subject < b.subject ? -1 : 1))
+    return [...m.values()].sort((a, b) => a.class - b.class)
   }, [sets])
 
   if (!sets) return <div className="py-10 text-center text-slate-500">Loading…</div>

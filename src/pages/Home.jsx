@@ -138,10 +138,17 @@ export default function Home() {
   const bottomBar = (
     <div className="fixed inset-x-0 bottom-0 z-20 border-t border-slate-200 bg-white/95 backdrop-blur">
       <div className="mx-auto max-w-4xl px-3 py-2.5 sm:px-4 space-y-2">
-        <div className="text-sm font-medium text-slate-800">
-          {selectedTopics.length
-            ? `${selectedTopics.length} topic chune · ${selectedQuestionCount} sawal`
-            : 'Topic/chapter par tick lagao, phir quiz shuru karo'}
+        <div className="flex items-center justify-between gap-2 text-sm font-medium text-slate-800">
+          <span>
+            {selectedTopics.length
+              ? `${selectedTopics.length} topic chune · ${selectedQuestionCount} sawal`
+              : 'Topic/chapter par tick lagao, phir quiz shuru karo'}
+          </span>
+          {selectedTopics.length > 0 && (
+            <button type="button" onClick={() => setSelected(new Set())} className="shrink-0 rounded-lg border border-slate-300 px-3 py-1 text-xs font-medium text-slate-700">
+              Saaf karo
+            </button>
+          )}
         </div>
         <div className="grid grid-cols-2 gap-2 text-sm sm:flex sm:flex-wrap sm:items-center">
           <label className="col-span-2 flex items-center gap-2 sm:col-auto">

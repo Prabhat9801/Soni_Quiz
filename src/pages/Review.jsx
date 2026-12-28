@@ -88,7 +88,7 @@ export default function Review() {
             onClick={handleRetry}
             className="rounded-lg bg-indigo-600 px-4 py-2.5 sm:py-2 text-sm font-semibold text-white hover:bg-indigo-700"
           >
-            🔁 Retry {attempt.mode === 'practiceset' ? '(same questions, shuffled)' : '(naye random questions)'}
+            🔁 Retry {attempt.mode === 'fixedset' || attempt.mode === 'practiceset' ? '(same questions, shuffled)' : '(naye random questions)'}
           </button>
           <button
             type="button"

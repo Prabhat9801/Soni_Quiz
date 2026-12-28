@@ -107,7 +107,7 @@ export async function loadFixedSet(slug) {
     for (const id of ref.ids) {
       const q = byId.get(id)
       if (!q) continue
-      out.push({ ...q, unitName: `${ref.chapter}`, topicName: topicName.get(q.topic) ?? '' })
+      out.push({ ...q, unitName: ref.subject ? `${ref.subject} · ${ref.chapter}` : ref.chapter, topicName: topicName.get(q.topic) ?? '' })
     }
   }
   return { label: set.label, questions: out }

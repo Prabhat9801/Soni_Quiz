@@ -101,53 +101,64 @@ manifest.classes = [...classMap.values()].sort((a, b) => a.class - b.class);
 for (const c of manifest.classes) c.subjects.sort((a, b) => (a.subject < b.subject ? -1 : 1));
 fs.writeFileSync(path.join(OUT, 'manifest.json'), JSON.stringify(manifest, null, 1));
 
-// ---- Fixed Practice Sets: per class + subject, packed by WHOLE chapters into ~100-question sets.
-// A set stores question references only ({ file, ids }), never copies of the questions.
+// ---- Fixed Practice Sets: per CLASS, 100 questions each, mixing all subjects of that class.
+// Chapters are never split (a chapter bigger than 100 becomes its own set). A set stores refs only.
 const SET_SIZE = 100;
 fs.mkdirSync(path.join(OUT, 'sets'), { recursive: true });
 const setsIndex = [];
-const chapterQuestions = new Map(); // file -> questions (already written above)
+const chapterQuestions = new Map();
 const questionsOf = (file) => {
   if (!chapterQuestions.has(file)) chapterQuestions.set(file, readJson(path.join(OUT, file)).questions);
   return chapterQuestions.get(file);
 };
 for (const cls of manifest.classes) {
-  for (const subj of cls.subjects) {
-    const chapters = subj.parts.flatMap((p) => p.chapters.map((c) => ({ ...c, part: p.part })))
-      .sort((a, b) => (a.part === b.part ? a.no - b.no : a.part < b.part ? -1 : 1));
-    const groups = [];
-    let cur = [];
-    let curN = 0;
-    for (const ch of chapters) {
-      if (curN > 0 && curN + ch.count > SET_SIZE) { groups.push(cur); cur = []; curN = 0; }
-      cur.push(ch);
-      curN += ch.count;
+  const chapters = cls.subjects.flatMap((s) =>
+    s.parts.flatMap((p) => p.chapters.map((c) => ({ ...c, subject: s.subject, part: p.part })))
+  );
+  // Pack whole chapters into sets of <= SET_SIZE. Each set takes the biggest remaining chapter that
+  // still fits, from ANY subject of this class, so sets mix subjects. A chapter bigger than SET_SIZE is its own set.
+  const remaining = [...chapters].sort((a, b) => b.count - a.count);
+  const groups = [];
+  while (remaining.length) {
+    const first = remaining.shift();
+    const g = [first];
+    let n = first.count;
+    if (n < SET_SIZE) {
+      let idx = remaining.findIndex((c) => n + c.count <= SET_SIZE);
+      while (idx !== -1) {
+        const c = remaining.splice(idx, 1)[0];
+        g.push(c);
+        n += c.count;
+        idx = remaining.findIndex((x) => n + x.count <= SET_SIZE);
+      }
     }
-    if (cur.length) groups.push(cur);
-    const subjSlug = subj.subject.toLowerCase().replace(/\s+/g, '-');
-    groups.forEach((g, i) => {
-      const number = i + 1;
-      const slug = `class${cls.class}-${subjSlug}-${String(number).padStart(2, '0')}`;
-      const refs = g.map((ch) => ({
-        file: ch.file,
-        chapter: ch.title,
-        ids: questionsOf(ch.file).map((q) => q.id),
-      }));
-      const count = refs.reduce((n, r) => n + r.ids.length, 0);
-      const label = `Class ${cls.class} · ${subj.subject} · Set ${number}`;
-      fs.writeFileSync(path.join(OUT, 'sets', `${slug}.json`), JSON.stringify({ slug, label, count, refs }));
-      setsIndex.push({
-        slug,
-        class: cls.class,
-        subject: subj.subject,
-        number,
-        label,
-        count,
-        chapters: g.map((ch) => ch.title),
-        file: `sets/${slug}.json`,
-      });
-    });
+    groups.push(g);
   }
+  groups.forEach((g) => g.sort((a, b) => (a.subject === b.subject ? (a.part === b.part ? a.no - b.no : a.part < b.part ? -1 : 1) : a.subject < b.subject ? -1 : 1)));
+  groups.forEach((g, i) => {
+    const number = i + 1;
+    const slug = `class${cls.class}-set-${String(number).padStart(2, '0')}`;
+    const refs = g.map((ch) => ({
+      file: ch.file,
+      chapter: ch.title,
+      subject: ch.subject,
+      ids: questionsOf(ch.file).map((q) => q.id),
+    }));
+    const count = refs.reduce((n, r) => n + r.ids.length, 0);
+    const subjects = [...new Set(g.map((c) => c.subject))];
+    const label = `Class ${cls.class} · Set ${number}`;
+    fs.writeFileSync(path.join(OUT, 'sets', `${slug}.json`), JSON.stringify({ slug, label, count, subjects, refs }));
+    setsIndex.push({
+      slug,
+      class: cls.class,
+      number,
+      label,
+      count,
+      subjects,
+      chapters: g.map((c) => c.title),
+      file: `sets/${slug}.json`,
+    });
+  });
 }
 fs.writeFileSync(path.join(OUT, 'sets', 'index.json'), JSON.stringify(setsIndex));
 manifest.totals.sets = setsIndex.length;
