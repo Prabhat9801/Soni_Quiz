@@ -1,0 +1,18 @@
+{
+  "vol": "c11_ps_part1",
+  "pdf": "Old_NCERT_Hindi_Books/Class_11/Political_Science/NCERT_Class11_Political_Science_Part1_Rajneeti_Sidhant_Hindi.pdf",
+  "pdf_pages": 164,
+  "chapters": [
+    {"no": 1, "title_hi": "राजनीतिक सिद्धांत – एक परिचय", "pdf_start": 13, "pdf_end": 28},
+    {"no": 2, "title_hi": "स्वतंत्रता", "pdf_start": 29, "pdf_end": 42},
+    {"no": 3, "title_hi": "समानता", "pdf_start": 43, "pdf_end": 63},
+    {"no": 4, "title_hi": "सामाजिक न्याय", "pdf_start": 64, "pdf_end": 76},
+    {"no": 5, "title_hi": "अधिकार", "pdf_start": 77, "pdf_end": 88},
+    {"no": 6, "title_hi": "नागरिकता", "pdf_start": 89, "pdf_end": 105},
+    {"no": 7, "title_hi": "राष्ट्रवाद", "pdf_start": 106, "pdf_end": 118},
+    {"no": 8, "title_hi": "धर्मनिरपेक्षता", "pdf_start": 119, "pdf_end": 136},
+    {"no": 9, "title_hi": "शांति", "pdf_start": 137, "pdf_end": 149},
+    {"no": 10, "title_hi": "विकास", "pdf_start": 150, "pdf_end": 164}
+  ],
+  "notes": "PDF page = printed page + 12. No chapter 0: the prelims (आमुख PDF 3-4, भूमिका PDF 5-6, मूल कर्तव्य PDF 10, उद्देशिका PDF 12) were judged not to be chapter teaching content. No appendix or index; chapter 10 ends on the last PDF page. The edition is the 2020-21 reprint."
+}

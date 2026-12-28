@@ -1,0 +1,18 @@
+{
+  "vol": "c07_ps_main",
+  "pdf": "Old_NCERT_Hindi_Books/Class_07/Political_Science/NCERT_Class07_Civics_Samajik_aur_Rajniti_Jeevan-II_Hindi.pdf",
+  "pdf_pages": 129,
+  "chapters": [
+    {"no": 0, "title_hi": "भारत का संविधान (उद्देशिका और नागरिकों के मूल कर्तव्य)", "pdf_start": 15, "pdf_end": 16},
+    {"no": 1, "title_hi": "समानता", "pdf_start": 20, "pdf_end": 31},
+    {"no": 2, "title_hi": "स्वास्थ्य में सरकार की भूमिका", "pdf_start": 34, "pdf_end": 45},
+    {"no": 3, "title_hi": "राज्य शासन कैसे काम करता है", "pdf_start": 46, "pdf_end": 57},
+    {"no": 4, "title_hi": "लड़के और लड़कियों के रूप में बड़ा होना", "pdf_start": 60, "pdf_end": 70},
+    {"no": 5, "title_hi": "औरतों ने बदली दुनिया", "pdf_start": 71, "pdf_end": 84},
+    {"no": 6, "title_hi": "संचार माध्यमों को समझना", "pdf_start": 87, "pdf_end": 96},
+    {"no": 7, "title_hi": "हमारे आस-पास के बाज़ार", "pdf_start": 99, "pdf_end": 108},
+    {"no": 8, "title_hi": "बाज़ार में एक कमीज़", "pdf_start": 109, "pdf_end": 118},
+    {"no": 9, "title_hi": "समानता के लिए संघर्ष", "pdf_start": 119, "pdf_end": 126}
+  ],
+  "notes": "Chapter 0 is only the Preamble and Fundamental Duties pages; foreword and teacher notes are excluded. Unit divider and 'for teachers' pages (PDF 18-19, 32-33, 58-59, 85-86, 97-98) are left out of chapter ranges. PDF pages 69 and 70 both show printed page 53 (duplicate), so the printed-to-PDF offset is 16 up to page 69 and 17 from page 70. References, map and poster are PDF 127-129."
+}

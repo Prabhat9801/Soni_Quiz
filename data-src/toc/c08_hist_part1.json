@@ -1,0 +1,18 @@
+{
+  "vol": "c08_hist_part1",
+  "pdf": "Old_NCERT_Hindi_Books/Class_08/History/NCERT_Class08_History_Hamare_Atit-III_Part1_Hindi.pdf",
+  "pdf_pages": 152,
+  "chapters": [
+    {"no": 1, "title_hi": "कैसे, कब और कहाँ", "pdf_start": 11, "pdf_end": 18},
+    {"no": 2, "title_hi": "व्यापार से साम्राज्य तक कंपनी की सत्ता स्थापित होती है", "pdf_start": 19, "pdf_end": 35},
+    {"no": 3, "title_hi": "ग्रामीण क्षेत्र पर शासन चलाना", "pdf_start": 36, "pdf_end": 48},
+    {"no": 4, "title_hi": "आदिवासी, दीकु और एक स्वर्ण युग की कल्पना", "pdf_start": 49, "pdf_end": 60},
+    {"no": 5, "title_hi": "जब जनता बग़ावत करती है 1857 और उसके बाद", "pdf_start": 61, "pdf_end": 74},
+    {"no": 6, "title_hi": "बुनकर, लोहा बनाने वाले और फैक्ट्री मालिक", "pdf_start": 75, "pdf_end": 90},
+    {"no": 7, "title_hi": "“देशी जनता” को सभ्य बनाना राष्ट्र को शिक्षित करना", "pdf_start": 91, "pdf_end": 103},
+    {"no": 8, "title_hi": "महिलाएँ, जाति एवं सुधार", "pdf_start": 104, "pdf_end": 118},
+    {"no": 9, "title_hi": "राष्ट्रीय आंदोलन का संघटन : 1870 के दशक से 1947 तक", "pdf_start": 119, "pdf_end": 137},
+    {"no": 10, "title_hi": "स्वतंत्रता के बाद", "pdf_start": 138, "pdf_end": 151}
+  ],
+  "notes": "IMPORTANT: despite the 'Part1' file name, this PDF is the complete book (all 10 chapters, 2019-20 print). The 'Part2' PDF appears to be the same complete book (2020-21 print; same TOC, 152 pages; sampled pages for ch1, ch6 and ch10 match), so do not generate questions from both. Printed page = PDF page - 10. PDF p.10 is a full-page painting before ch1; p.152 is a blank notes page. आमुख (PDF p.3-4) omitted as non-teaching. Titles follow chapter headings (the printed TOC has a typo in ch8: 'एवं एवं')."
+}

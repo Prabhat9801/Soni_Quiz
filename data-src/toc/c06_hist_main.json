@@ -1,0 +1,20 @@
+{
+  "vol": "c06_hist_main",
+  "pdf": "Old_NCERT_Hindi_Books/Class_06/History/NCERT_Class06_History_Hamare_Ateet_Hindi.pdf",
+  "pdf_pages": 140,
+  "chapters": [
+    {"no": 0, "title_hi": "क्यों पढ़ें हम इतिहास?", "pdf_start": 6, "pdf_end": 8},
+    {"no": 1, "title_hi": "क्या, कब, कहाँ और कैसे?", "pdf_start": 13, "pdf_end": 22},
+    {"no": 2, "title_hi": "आखेट-खाद्य संग्रह से भोजन उत्पादन तक", "pdf_start": 23, "pdf_end": 35},
+    {"no": 3, "title_hi": "आरंभिक नगर", "pdf_start": 36, "pdf_end": 46},
+    {"no": 4, "title_hi": "क्या बताती हैं हमें किताबें और कब्रें", "pdf_start": 47, "pdf_end": 57},
+    {"no": 5, "title_hi": "राज्य, राजा और एक प्राचीन गणराज्य", "pdf_start": 58, "pdf_end": 68},
+    {"no": 6, "title_hi": "नए प्रश्न नए विचार", "pdf_start": 69, "pdf_end": 78},
+    {"no": 7, "title_hi": "अशोक: एक अनोखा सम्राट जिसने युद्ध का त्याग किया", "pdf_start": 79, "pdf_end": 90},
+    {"no": 8, "title_hi": "खुशहाल गाँव और समृद्ध शहर", "pdf_start": 91, "pdf_end": 102},
+    {"no": 9, "title_hi": "व्यापारी, राजा और तीर्थयात्री", "pdf_start": 103, "pdf_end": 114},
+    {"no": 10, "title_hi": "नए साम्राज्य और राज्य", "pdf_start": 115, "pdf_end": 125},
+    {"no": 11, "title_hi": "इमारतें, चित्र तथा किताबें", "pdf_start": 126, "pdf_end": 137}
+  ],
+  "notes": "Chapter 0 covers PDF p.6 (संविधान की उद्देशिका) and pp.7-8 (क्यों पढ़ें हम इतिहास?); आमुख (pp.3-4) excluded as non-teaching. Chapter PDF page = printed page + 12. After ch.11: p.138 'तिथियों पर एक नज़र' (date summary of the whole book, useful for revision but not a chapter), p.139 political map of India, p.140 blank notes page."
+}

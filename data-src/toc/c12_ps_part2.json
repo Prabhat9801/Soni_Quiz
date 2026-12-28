@@ -1,0 +1,17 @@
+{
+  "vol": "c12_ps_part2",
+  "pdf": "Old_NCERT_Hindi_Books/Class_12/Political_Science/NCERT_Class12_Political_Science_Part2_Swatantra_Bharat_Mein_Rajniti-II_Hindi.pdf",
+  "pdf_pages": 208,
+  "chapters": [
+    {"no": 1, "title_hi": "राष्ट्र-निर्माण की चुनौतियाँ", "pdf_start": 14, "pdf_end": 37},
+    {"no": 2, "title_hi": "एक दल के प्रभुत्व का दौर", "pdf_start": 38, "pdf_end": 57},
+    {"no": 3, "title_hi": "नियोजित विकास की राजनीति", "pdf_start": 58, "pdf_end": 75},
+    {"no": 4, "title_hi": "भारत के विदेश संबंध", "pdf_start": 76, "pdf_end": 93},
+    {"no": 5, "title_hi": "कांग्रेस प्रणाली : चुनौतियाँ और पुनर्स्थापना", "pdf_start": 94, "pdf_end": 113},
+    {"no": 6, "title_hi": "लोकतांत्रिक व्यवस्था का संकट", "pdf_start": 114, "pdf_end": 139},
+    {"no": 7, "title_hi": "जन आंदोलनों का उदय", "pdf_start": 140, "pdf_end": 159},
+    {"no": 8, "title_hi": "क्षेत्रीय आकांक्षाएँ", "pdf_start": 160, "pdf_end": 183},
+    {"no": 9, "title_hi": "भारतीय राजनीति : नए बदलाव", "pdf_start": 184, "pdf_end": 207}
+  ],
+  "notes": "PDF page = printed page + 12. Each chapter starts at its 'इस अध्याय में' opener page. आमुख (PDF 3-4) and पाठकों के नाम एक पत्र (PDF 5-7) are not included as chapter 0 (front matter, not teaching content). PDF 208 is a CVC integrity pledge, excluded."
+}

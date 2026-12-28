@@ -1,0 +1,135 @@
+[
+ {
+  "vol": "c06_hist_main",
+  "class": 6,
+  "subject": "History",
+  "part": "Main",
+  "pdf": "Old_NCERT_Hindi_Books/Class_06/History/NCERT_Class06_History_Hamare_Ateet_Hindi.pdf"
+ },
+ {
+  "vol": "c06_ps_main",
+  "class": 6,
+  "subject": "Political_Science",
+  "part": "Main",
+  "pdf": "Old_NCERT_Hindi_Books/Class_06/Political_Science/NCERT_Class06_Civics_Samajik_Evam_Rajnitik_Jeevan_Hindi.pdf"
+ },
+ {
+  "vol": "c07_hist_main",
+  "class": 7,
+  "subject": "History",
+  "part": "Main",
+  "pdf": "Old_NCERT_Hindi_Books/Class_07/History/NCERT_Class07_History_Hamare_Ateet-II_Hindi.pdf"
+ },
+ {
+  "vol": "c07_ps_main",
+  "class": 7,
+  "subject": "Political_Science",
+  "part": "Main",
+  "pdf": "Old_NCERT_Hindi_Books/Class_07/Political_Science/NCERT_Class07_Civics_Samajik_aur_Rajniti_Jeevan-II_Hindi.pdf"
+ },
+ {
+  "vol": "c08_hist_part1",
+  "class": 8,
+  "subject": "History",
+  "part": "Part1",
+  "pdf": "Old_NCERT_Hindi_Books/Class_08/History/NCERT_Class08_History_Hamare_Atit-III_Part1_Hindi.pdf"
+ },
+ {
+  "vol": "c08_hist_part2",
+  "class": 8,
+  "subject": "History",
+  "part": "Part2",
+  "pdf": "Old_NCERT_Hindi_Books/Class_08/History/NCERT_Class08_History_Hamare_Atit-III_Part2_Hindi.pdf"
+ },
+ {
+  "vol": "c08_ps_main",
+  "class": 8,
+  "subject": "Political_Science",
+  "part": "Main",
+  "pdf": "Old_NCERT_Hindi_Books/Class_08/Political_Science/NCERT_Class08_Civics_Samajik_Evam_Rajnitik_Jeevan-III_Hindi.pdf"
+ },
+ {
+  "vol": "c09_hist_main",
+  "class": 9,
+  "subject": "History",
+  "part": "Main",
+  "pdf": "Old_NCERT_Hindi_Books/Class_09/History/NCERT_Class09_History_Bharat_Aur_Samkalin_Vishwa-I_Hindi.pdf"
+ },
+ {
+  "vol": "c09_ps_main",
+  "class": 9,
+  "subject": "Political_Science",
+  "part": "Main",
+  "pdf": "Old_NCERT_Hindi_Books/Class_09/Political_Science/NCERT_Class09_Political_Science_Loktantrik_Rajniti-I_Hindi.pdf"
+ },
+ {
+  "vol": "c10_hist_main",
+  "class": 10,
+  "subject": "History",
+  "part": "Main",
+  "pdf": "Old_NCERT_Hindi_Books/Class_10/History/NCERT_Class10_History_Bharat_Aur_Samakalin_Vishwa-II_Hindi.pdf"
+ },
+ {
+  "vol": "c10_ps_main",
+  "class": 10,
+  "subject": "Political_Science",
+  "part": "Main",
+  "pdf": "Old_NCERT_Hindi_Books/Class_10/Political_Science/NCERT_Class10_Political_Science_Loktantrik_Rajniti-II_Hindi.pdf"
+ },
+ {
+  "vol": "c11_hist_main",
+  "class": 11,
+  "subject": "History",
+  "part": "Main",
+  "pdf": "Old_NCERT_Hindi_Books/Class_11/History/NCERT_Class11_History_Vishwa_Itihas_Ke_Kuch_Vishay_Hindi.pdf"
+ },
+ {
+  "vol": "c11_ps_part1",
+  "class": 11,
+  "subject": "Political_Science",
+  "part": "Part1",
+  "pdf": "Old_NCERT_Hindi_Books/Class_11/Political_Science/NCERT_Class11_Political_Science_Part1_Rajneeti_Sidhant_Hindi.pdf"
+ },
+ {
+  "vol": "c11_ps_part2",
+  "class": 11,
+  "subject": "Political_Science",
+  "part": "Part2",
+  "pdf": "Old_NCERT_Hindi_Books/Class_11/Political_Science/NCERT_Class11_Political_Science_Part2_Bharat_Ka_Samvidhan_Hindi.pdf"
+ },
+ {
+  "vol": "c12_hist_part1",
+  "class": 12,
+  "subject": "History",
+  "part": "Part1",
+  "pdf": "Old_NCERT_Hindi_Books/Class_12/History/NCERT_Class12_History_Bharatiya_Itihas_Ke_Kuchh_Vishay_Part1_Hindi.pdf"
+ },
+ {
+  "vol": "c12_hist_part2",
+  "class": 12,
+  "subject": "History",
+  "part": "Part2",
+  "pdf": "Old_NCERT_Hindi_Books/Class_12/History/NCERT_Class12_History_Bharatiya_Itihas_Ke_Kuchh_Vishay_Part2_Hindi.pdf"
+ },
+ {
+  "vol": "c12_hist_part3",
+  "class": 12,
+  "subject": "History",
+  "part": "Part3",
+  "pdf": "Old_NCERT_Hindi_Books/Class_12/History/NCERT_Class12_History_Bharatiya_Itihas_Ke_Kuchh_Vishay_Part3_Hindi.pdf"
+ },
+ {
+  "vol": "c12_ps_part1",
+  "class": 12,
+  "subject": "Political_Science",
+  "part": "Part1",
+  "pdf": "Old_NCERT_Hindi_Books/Class_12/Political_Science/NCERT_Class12_Political_Science_Part1_Samkalin_Vishwa_Rajniti_Hindi.pdf"
+ },
+ {
+  "vol": "c12_ps_part2",
+  "class": 12,
+  "subject": "Political_Science",
+  "part": "Part2",
+  "pdf": "Old_NCERT_Hindi_Books/Class_12/Political_Science/NCERT_Class12_Political_Science_Part2_Swatantra_Bharat_Mein_Rajniti-II_Hindi.pdf"
+ }
+]

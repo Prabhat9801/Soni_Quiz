@@ -1,0 +1,14 @@
+{
+  "vol": "c12_hist_part3",
+  "pdf": "Old_NCERT_Hindi_Books/Class_12/History/NCERT_Class12_History_Bharatiya_Itihas_Ke_Kuchh_Vishay_Part3_Hindi.pdf",
+  "pdf_pages": 188,
+  "chapters": [
+    {"no": 10, "title_hi": "उपनिवेशवाद और देहात", "pdf_start": 13, "pdf_end": 43},
+    {"no": 11, "title_hi": "विद्रोही और राज", "pdf_start": 44, "pdf_end": 71},
+    {"no": 12, "title_hi": "औपनिवेशिक शहर", "pdf_start": 72, "pdf_end": 101},
+    {"no": 13, "title_hi": "महात्मा गाँधी और राष्ट्रीय आंदोलन", "pdf_start": 102, "pdf_end": 131},
+    {"no": 14, "title_hi": "विभाजन को समझना", "pdf_start": 132, "pdf_end": 160},
+    {"no": 15, "title_hi": "संविधान का निर्माण", "pdf_start": 161, "pdf_end": 187}
+  ],
+  "notes": "Chapter numbers 10-15 are as printed in the book (विषय दस to पंद्रह). Titles are main titles only, without subtitles. PDF page = printed page - 244. Prelims (आमुख, अध्ययन का केंद्रबिंदु निश्चित करना, पुस्तक का प्रयोग) are not syllabus teaching content, so no chapter 0. PDF page 188 is picture credits."
+}

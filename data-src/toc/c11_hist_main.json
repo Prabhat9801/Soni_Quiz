@@ -1,0 +1,80 @@
+{
+  "vol": "c11_hist_main",
+  "pdf": "Old_NCERT_Hindi_Books/Class_11/History/NCERT_Class11_History_Vishwa_Itihas_Ke_Kuch_Vishay_Hindi.pdf",
+  "pdf_pages": 272,
+  "chapters": [
+    {
+      "no": 0,
+      "title_hi": "विश्व इतिहास का अध्ययन",
+      "pdf_start": 5,
+      "pdf_end": 6
+    },
+    {
+      "no": 1,
+      "title_hi": "समय की शुरुआत से",
+      "pdf_start": 18,
+      "pdf_end": 38
+    },
+    {
+      "no": 2,
+      "title_hi": "लेखन कला और शहरी जीवन",
+      "pdf_start": 39,
+      "pdf_end": 58
+    },
+    {
+      "no": 3,
+      "title_hi": "तीन महाद्वीपों में फैला हुआ साम्राज्य",
+      "pdf_start": 68,
+      "pdf_end": 86
+    },
+    {
+      "no": 4,
+      "title_hi": "इस्लाम का उदय और विस्तार–लगभग 570-1200 ई.",
+      "pdf_start": 87,
+      "pdf_end": 113
+    },
+    {
+      "no": 5,
+      "title_hi": "यायावर साम्राज्य",
+      "pdf_start": 114,
+      "pdf_end": 132
+    },
+    {
+      "no": 6,
+      "title_hi": "तीन वर्ग",
+      "pdf_start": 142,
+      "pdf_end": 161
+    },
+    {
+      "no": 7,
+      "title_hi": "बदलती हुई सांस्कृतिक परंपराएँ",
+      "pdf_start": 162,
+      "pdf_end": 177
+    },
+    {
+      "no": 8,
+      "title_hi": "संस्कृतियों का टकराव",
+      "pdf_start": 178,
+      "pdf_end": 194
+    },
+    {
+      "no": 9,
+      "title_hi": "औद्योगिक क्रांति",
+      "pdf_start": 206,
+      "pdf_end": 222
+    },
+    {
+      "no": 10,
+      "title_hi": "मूल निवासियों का विस्थापन",
+      "pdf_start": 223,
+      "pdf_end": 240
+    },
+    {
+      "no": 11,
+      "title_hi": "आधुनिकीकरण के रास्ते",
+      "pdf_start": 241,
+      "pdf_end": 269
+    }
+  ],
+  "notes": "Printed page = PDF page - 10. Chapter 0 is the प्रस्तावना (आमुख on PDF 3-4 left out as a publisher foreword). Teaching material outside chapter ranges (section divider + भूमिका + कालक्रम): अनुभाग एक PDF 11-17, दो 59-67, तीन 133-141, चार 195-205. निष्कर्ष (conclusion, not a numbered chapter) is PDF 270-272. Book is the 2020-21 reprint."
+}

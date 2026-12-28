@@ -1,0 +1,12 @@
+{
+  "vol": "c12_hist_part1",
+  "pdf": "Old_NCERT_Hindi_Books/Class_12/History/NCERT_Class12_History_Bharatiya_Itihas_Ke_Kuchh_Vishay_Part1_Hindi.pdf",
+  "pdf_pages": 128,
+  "chapters": [
+    {"no": 1, "title_hi": "ईंटें, मनके तथा अस्थियाँ", "pdf_start": 15, "pdf_end": 41},
+    {"no": 2, "title_hi": "राजा, किसान और नगर", "pdf_start": 42, "pdf_end": 66},
+    {"no": 3, "title_hi": "बंधुत्व, जाति तथा वर्ग", "pdf_start": 67, "pdf_end": 95},
+    {"no": 4, "title_hi": "विचारक, विश्वास और इमारतें", "pdf_start": 96, "pdf_end": 127}
+  ],
+  "notes": "Chapter numbers 1-4 are as printed (विषय एक to चार). Titles are main titles only, without subtitles. PDF page = printed page + 14. No chapter 0: prelims (आमुख, अध्ययन का केंद्रबिंदु निश्चित करना, पुस्तक का प्रयोग) are introductory. PDF page 128 is picture credits."
+}

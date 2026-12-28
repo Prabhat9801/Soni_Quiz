@@ -1,0 +1,17 @@
+{
+  "vol": "c10_ps_main",
+  "pdf": "Old_NCERT_Hindi_Books/Class_10/Political_Science/NCERT_Class10_Political_Science_Loktantrik_Rajniti-II_Hindi.pdf",
+  "pdf_pages": 124,
+  "chapters": [
+    {"no": 0, "title_hi": "भारत का संविधान — उद्देशिका", "pdf_start": 12, "pdf_end": 12},
+    {"no": 1, "title_hi": "सत्ता की साझेदारी", "pdf_start": 13, "pdf_end": 24},
+    {"no": 2, "title_hi": "संघवाद", "pdf_start": 25, "pdf_end": 40},
+    {"no": 3, "title_hi": "लोकतंत्र और विविधता", "pdf_start": 41, "pdf_end": 50},
+    {"no": 4, "title_hi": "जाति, धर्म और लैंगिक मसले", "pdf_start": 51, "pdf_end": 68},
+    {"no": 5, "title_hi": "जन-संघर्ष और आंदोलन", "pdf_start": 69, "pdf_end": 82},
+    {"no": 6, "title_hi": "राजनीतिक दल", "pdf_start": 83, "pdf_end": 100},
+    {"no": 7, "title_hi": "लोकतंत्र के परिणाम", "pdf_start": 101, "pdf_end": 112},
+    {"no": 8, "title_hi": "लोकतंत्र की चुनौतियाँ", "pdf_start": 113, "pdf_end": 124}
+  ],
+  "notes": "PDF page = printed page + 12 for chapter bodies. Chapter 0 is only the Constitution Preamble page; other prelims (आमुख, आपके लिए एक चिट्ठी, इस किताब का उपयोग कैसे करें, committee, आभार) are not teaching content and are excluded. No appendix or index; chapter 8 ends on the last PDF page. 2020-21 reprint."
+}

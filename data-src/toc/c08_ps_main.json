@@ -1,0 +1,18 @@
+{
+  "vol": "c08_ps_main",
+  "pdf": "Old_NCERT_Hindi_Books/Class_08/Political_Science/NCERT_Class08_Civics_Samajik_Evam_Rajnitik_Jeevan-III_Hindi.pdf",
+  "pdf_pages": 144,
+  "chapters": [
+    {"no": 1, "title_hi": "भारतीय संविधान", "pdf_start": 15, "pdf_end": 27},
+    {"no": 2, "title_hi": "धर्मनिरपेक्षता की समझ", "pdf_start": 28, "pdf_end": 37},
+    {"no": 3, "title_hi": "हमें संसद क्यों चाहिए?", "pdf_start": 40, "pdf_end": 51},
+    {"no": 4, "title_hi": "कानूनों की समझ", "pdf_start": 52, "pdf_end": 61},
+    {"no": 5, "title_hi": "न्यायपालिका", "pdf_start": 64, "pdf_end": 75},
+    {"no": 6, "title_hi": "हमारी आपराधिक न्याय प्रणाली", "pdf_start": 76, "pdf_end": 87},
+    {"no": 7, "title_hi": "हाशियाकरण की समझ", "pdf_start": 90, "pdf_end": 103},
+    {"no": 8, "title_hi": "हाशियाकरण से निपटना", "pdf_start": 104, "pdf_end": 113},
+    {"no": 9, "title_hi": "जनसुविधाएँ", "pdf_start": 116, "pdf_end": 129},
+    {"no": 10, "title_hi": "कानून और सामाजिक न्याय", "pdf_start": 130, "pdf_end": 142}
+  ],
+  "notes": "Printed page 11 (in chapter 1, between PDF pages 21 and 22) is missing from the PDF, so the offset is PDF = printed + 11 up to printed 10 and printed + 10 afterwards. Unit cover and teacher-note pages (PDF 13-14, 38-39, 62-63, 88-89, 114-115) are excluded from chapter ranges. PDF 143 is an unnumbered closing essay 'एक जीवित आदर्श के रूप में संविधान' (not listed in the TOC, not included as a chapter); PDF 144 is references (संदर्भ). Prelims (आमुख, teachers' note) omitted as not student teaching content."
+}

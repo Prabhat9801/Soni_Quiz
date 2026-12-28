@@ -1,0 +1,13 @@
+{
+  "vol": "c09_hist_main",
+  "pdf": "Old_NCERT_Hindi_Books/Class_09/History/NCERT_Class09_History_Bharat_Aur_Samkalin_Vishwa-I_Hindi.pdf",
+  "pdf_pages": 128,
+  "chapters": [
+    {"no": 1, "title_hi": "फ़्रांसीसी क्रांति", "pdf_start": 13, "pdf_end": 34},
+    {"no": 2, "title_hi": "यूरोप में समाजवाद एवं रूसी क्रांति", "pdf_start": 35, "pdf_end": 58},
+    {"no": 3, "title_hi": "नात्सीवाद और हिटलर का उदय", "pdf_start": 59, "pdf_end": 84},
+    {"no": 4, "title_hi": "वन्य-समाज और उपनिवेशवाद", "pdf_start": 87, "pdf_end": 106},
+    {"no": 5, "title_hi": "आधुनिक विश्व में चरवाहे", "pdf_start": 107, "pdf_end": 126}
+  ],
+  "notes": "Titles are as printed on the chapter opening pages; the विषय-सूची prints ch1 as 'फ़्राँसिसी क्रांति' and ch4 as 'वन्य समाज एवं उपनिवेशवाद'. PDF page = printed page + 10. Section intros (खण्ड I: PDF 11-12, खण्ड II: PDF 85-86) are not included in any chapter. Prelims (आमुख PDF 3-4, 'इतिहास और बदलती दुनिया' PDF 5-6) omitted as non-chapter teaching content. PDF 127 is आभार, 128 blank टिप्पणी. PDF 10 says 'किसान और काश्तकार', 'इतिहास और खेल: क्रिकेट की कहानी' and 'पहनावे का सामाजिक इतिहास' are available only digitally via QR code; they are not in this PDF."
+}

@@ -1,0 +1,62 @@
+{
+  "vol": "c12_ps_part1",
+  "pdf": "Old_NCERT_Hindi_Books/Class_12/Political_Science/NCERT_Class12_Political_Science_Part1_Samkalin_Vishwa_Rajniti_Hindi.pdf",
+  "pdf_pages": 160,
+  "chapters": [
+    {
+      "no": 1,
+      "title_hi": "शीतयुद्ध का दौर",
+      "pdf_start": 11,
+      "pdf_end": 26
+    },
+    {
+      "no": 2,
+      "title_hi": "दो ध्रुवीयता का अंत",
+      "pdf_start": 27,
+      "pdf_end": 40
+    },
+    {
+      "no": 3,
+      "title_hi": "समकालीन विश्व में अमरीकी वर्चस्व",
+      "pdf_start": 41,
+      "pdf_end": 60
+    },
+    {
+      "no": 4,
+      "title_hi": "सत्ता के वैकल्पिक केंद्र",
+      "pdf_start": 61,
+      "pdf_end": 74
+    },
+    {
+      "no": 5,
+      "title_hi": "समकालीन दक्षिण एशिया",
+      "pdf_start": 75,
+      "pdf_end": 90
+    },
+    {
+      "no": 6,
+      "title_hi": "अंतर्राष्ट्रीय संगठन",
+      "pdf_start": 91,
+      "pdf_end": 108
+    },
+    {
+      "no": 7,
+      "title_hi": "समकालीन विश्व में सुरक्षा",
+      "pdf_start": 109,
+      "pdf_end": 126
+    },
+    {
+      "no": 8,
+      "title_hi": "पर्यावरण और प्राकृतिक संसाधन",
+      "pdf_start": 127,
+      "pdf_end": 144
+    },
+    {
+      "no": 9,
+      "title_hi": "वैश्वीकरण",
+      "pdf_start": 145,
+      "pdf_end": 158
+    }
+  ],
+  "notes": "Chapter starts verified from each opening page (PDF page = printed page + 10). Pages 159-160 are blank टिप्पणी pages, excluded. Prelims (आमुख, दो बातें, पढ़ने-समझने के लिए कुछ और सामग्री) are not teaching content, so there is no chapter 0. Chapter 4 title follows the contents page (केंद्र); the chapter heading spells it केन्द्र."
+}

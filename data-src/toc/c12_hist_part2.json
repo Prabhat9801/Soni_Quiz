@@ -1,0 +1,13 @@
+{
+  "vol": "c12_hist_part2",
+  "pdf": "Old_NCERT_Hindi_Books/Class_12/History/NCERT_Class12_History_Bharatiya_Itihas_Ke_Kuchh_Vishay_Part2_Hindi.pdf",
+  "pdf_pages": 156,
+  "chapters": [
+    {"no": 5, "title_hi": "यात्रियों के नज़रिए", "pdf_start": 15, "pdf_end": 39},
+    {"no": 6, "title_hi": "भक्ति-सूफ़ी परंपराएँ", "pdf_start": 40, "pdf_end": 69},
+    {"no": 7, "title_hi": "एक साम्राज्य की राजधानी: विजयनगर", "pdf_start": 70, "pdf_end": 95},
+    {"no": 8, "title_hi": "किसान, ज़मींदार और राज्य", "pdf_start": 96, "pdf_end": 123},
+    {"no": 9, "title_hi": "शासक और इतिवृत्त", "pdf_start": 124, "pdf_end": 154}
+  ],
+  "notes": "Chapter numbers follow the book (विषय 5-9; Part 1 has 1-4). PDF page = printed page - 100. Chapter 9 heading reads 'शासक और इतिवृत्त: मुग़ल दरबार' while the विषय सूची reads 'शासक और विभिन्न इतिवृत्त'; the chapter heading is used. PDF pages 155-156 are picture credits. No chapter 0: prelims (आमुख, अध्ययन का केंद्रबिंदु निश्चित करना on PDF 7-8, usage guide) are introductory and were left out."
+}

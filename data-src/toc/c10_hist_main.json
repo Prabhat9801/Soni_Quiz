@@ -1,0 +1,14 @@
+{
+  "vol": "c10_hist_main",
+  "pdf": "Old_NCERT_Hindi_Books/Class_10/History/NCERT_Class10_History_Bharat_Aur_Samakalin_Vishwa-II_Hindi.pdf",
+  "pdf_pages": 140,
+  "chapters": [
+    {"no": 0, "title_hi": "परिचय", "pdf_start": 9, "pdf_end": 10},
+    {"no": 1, "title_hi": "यूरोप में राष्ट्रवाद का उदय", "pdf_start": 15, "pdf_end": 40},
+    {"no": 2, "title_hi": "भारत में राष्ट्रवाद", "pdf_start": 41, "pdf_end": 62},
+    {"no": 3, "title_hi": "भूमंडलीकृत विश्व का बनना", "pdf_start": 65, "pdf_end": 90},
+    {"no": 4, "title_hi": "औद्योगीकरण का युग", "pdf_start": 91, "pdf_end": 114},
+    {"no": 5, "title_hi": "मुद्रण संस्कृति और आधुनिक दुनिया", "pdf_start": 117, "pdf_end": 140}
+  ],
+  "notes": "Chapter 0 is the introduction (परिचय). Excluded: आमुख (PDF 3-4) and the Constitution preamble (PDF 6) as not subject teaching content. Section divider pages (खण्ड I: 13-14, II: 63-64, III: 115-116) are outside chapter ranges. PDF page 12 says three chapters (इंडो-चाइना में राष्ट्रवादी आंदोलन; काम, आराम और जीवन; उपन्यास, समाज और इतिहास) are available only by QR code and are not in this PDF."
+}

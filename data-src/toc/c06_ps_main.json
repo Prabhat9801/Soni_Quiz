@@ -1,0 +1,18 @@
+{
+  "vol": "c06_ps_main",
+  "pdf": "Old_NCERT_Hindi_Books/Class_06/Political_Science/NCERT_Class06_Civics_Samajik_Evam_Rajnitik_Jeevan_Hindi.pdf",
+  "pdf_pages": 116,
+  "chapters": [
+    {"no": 0, "title_hi": "भारत का संविधान - उद्देशिका", "pdf_start": 6, "pdf_end": 6},
+    {"no": 1, "title_hi": "विविधता की समझ", "pdf_start": 19, "pdf_end": 30},
+    {"no": 2, "title_hi": "विविधता एवं भेदभाव", "pdf_start": 31, "pdf_end": 44},
+    {"no": 3, "title_hi": "सरकार क्या है?", "pdf_start": 47, "pdf_end": 54},
+    {"no": 4, "title_hi": "लोकतांत्रिक सरकार के मुख्य तत्त्व", "pdf_start": 55, "pdf_end": 62},
+    {"no": 5, "title_hi": "पंचायती राज", "pdf_start": 65, "pdf_end": 72},
+    {"no": 6, "title_hi": "गाँव का प्रशासन", "pdf_start": 73, "pdf_end": 80},
+    {"no": 7, "title_hi": "नगर प्रशासन", "pdf_start": 81, "pdf_end": 90},
+    {"no": 8, "title_hi": "ग्रामीण क्षेत्र में आजीविका", "pdf_start": 93, "pdf_end": 103},
+    {"no": 9, "title_hi": "शहरी क्षेत्र में आजीविका", "pdf_start": 104, "pdf_end": 115}
+  ],
+  "notes": "Printed page = PDF page - 16. Chapter 0 is only the Preamble (PDF 6); Fundamental Duties (Article 51A) is on PDF 16, not included in the range. Excluded: आमुख (3-4) and teacher guide 'किताब कैसे इस्तेमाल करें' (9-14); unit dividers and blanks (17, 45-46, 63-64, 91-92); PDF 18 is a note box on the use of feminine forms, placed before chapter 1; संदर्भ is PDF 116."
+}

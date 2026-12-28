@@ -1,0 +1,1379 @@
+[
+ {
+  "vol": "c06_hist_main",
+  "chapter_no": 0,
+  "title_hi": "क्यों पढ़ें हम इतिहास?",
+  "pdf_start": 6,
+  "pdf_end": 8,
+  "out": "data-src/q/c06_hist_main/ch00.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_06/History/NCERT_Class06_History_Hamare_Ateet_Hindi.pdf"
+ },
+ {
+  "vol": "c06_hist_main",
+  "chapter_no": 1,
+  "title_hi": "क्या, कब, कहाँ और कैसे?",
+  "pdf_start": 13,
+  "pdf_end": 22,
+  "out": "data-src/q/c06_hist_main/ch01.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_06/History/NCERT_Class06_History_Hamare_Ateet_Hindi.pdf"
+ },
+ {
+  "vol": "c06_hist_main",
+  "chapter_no": 2,
+  "title_hi": "आखेट-खाद्य संग्रह से भोजन उत्पादन तक",
+  "pdf_start": 23,
+  "pdf_end": 35,
+  "out": "data-src/q/c06_hist_main/ch02.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_06/History/NCERT_Class06_History_Hamare_Ateet_Hindi.pdf"
+ },
+ {
+  "vol": "c06_hist_main",
+  "chapter_no": 3,
+  "title_hi": "आरंभिक नगर",
+  "pdf_start": 36,
+  "pdf_end": 46,
+  "out": "data-src/q/c06_hist_main/ch03.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_06/History/NCERT_Class06_History_Hamare_Ateet_Hindi.pdf"
+ },
+ {
+  "vol": "c06_hist_main",
+  "chapter_no": 4,
+  "title_hi": "क्या बताती हैं हमें किताबें और कब्रें",
+  "pdf_start": 47,
+  "pdf_end": 57,
+  "out": "data-src/q/c06_hist_main/ch04.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_06/History/NCERT_Class06_History_Hamare_Ateet_Hindi.pdf"
+ },
+ {
+  "vol": "c06_hist_main",
+  "chapter_no": 5,
+  "title_hi": "राज्य, राजा और एक प्राचीन गणराज्य",
+  "pdf_start": 58,
+  "pdf_end": 68,
+  "out": "data-src/q/c06_hist_main/ch05.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_06/History/NCERT_Class06_History_Hamare_Ateet_Hindi.pdf"
+ },
+ {
+  "vol": "c06_hist_main",
+  "chapter_no": 6,
+  "title_hi": "नए प्रश्न नए विचार",
+  "pdf_start": 69,
+  "pdf_end": 78,
+  "out": "data-src/q/c06_hist_main/ch06.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_06/History/NCERT_Class06_History_Hamare_Ateet_Hindi.pdf"
+ },
+ {
+  "vol": "c06_hist_main",
+  "chapter_no": 7,
+  "title_hi": "अशोक: एक अनोखा सम्राट जिसने युद्ध का त्याग किया",
+  "pdf_start": 79,
+  "pdf_end": 90,
+  "out": "data-src/q/c06_hist_main/ch07.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_06/History/NCERT_Class06_History_Hamare_Ateet_Hindi.pdf"
+ },
+ {
+  "vol": "c06_hist_main",
+  "chapter_no": 8,
+  "title_hi": "खुशहाल गाँव और समृद्ध शहर",
+  "pdf_start": 91,
+  "pdf_end": 102,
+  "out": "data-src/q/c06_hist_main/ch08.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_06/History/NCERT_Class06_History_Hamare_Ateet_Hindi.pdf"
+ },
+ {
+  "vol": "c06_hist_main",
+  "chapter_no": 9,
+  "title_hi": "व्यापारी, राजा और तीर्थयात्री",
+  "pdf_start": 103,
+  "pdf_end": 114,
+  "out": "data-src/q/c06_hist_main/ch09.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_06/History/NCERT_Class06_History_Hamare_Ateet_Hindi.pdf"
+ },
+ {
+  "vol": "c06_hist_main",
+  "chapter_no": 10,
+  "title_hi": "नए साम्राज्य और राज्य",
+  "pdf_start": 115,
+  "pdf_end": 125,
+  "out": "data-src/q/c06_hist_main/ch10.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_06/History/NCERT_Class06_History_Hamare_Ateet_Hindi.pdf"
+ },
+ {
+  "vol": "c06_hist_main",
+  "chapter_no": 11,
+  "title_hi": "इमारतें, चित्र तथा किताबें",
+  "pdf_start": 126,
+  "pdf_end": 137,
+  "out": "data-src/q/c06_hist_main/ch11.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_06/History/NCERT_Class06_History_Hamare_Ateet_Hindi.pdf"
+ },
+ {
+  "vol": "c06_ps_main",
+  "chapter_no": 0,
+  "title_hi": "भारत का संविधान - उद्देशिका",
+  "pdf_start": 6,
+  "pdf_end": 6,
+  "out": "data-src/q/c06_ps_main/ch00.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_06/Political_Science/NCERT_Class06_Civics_Samajik_Evam_Rajnitik_Jeevan_Hindi.pdf"
+ },
+ {
+  "vol": "c06_ps_main",
+  "chapter_no": 1,
+  "title_hi": "विविधता की समझ",
+  "pdf_start": 19,
+  "pdf_end": 30,
+  "out": "data-src/q/c06_ps_main/ch01.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_06/Political_Science/NCERT_Class06_Civics_Samajik_Evam_Rajnitik_Jeevan_Hindi.pdf"
+ },
+ {
+  "vol": "c06_ps_main",
+  "chapter_no": 2,
+  "title_hi": "विविधता एवं भेदभाव",
+  "pdf_start": 31,
+  "pdf_end": 44,
+  "out": "data-src/q/c06_ps_main/ch02.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_06/Political_Science/NCERT_Class06_Civics_Samajik_Evam_Rajnitik_Jeevan_Hindi.pdf"
+ },
+ {
+  "vol": "c06_ps_main",
+  "chapter_no": 3,
+  "title_hi": "सरकार क्या है?",
+  "pdf_start": 47,
+  "pdf_end": 54,
+  "out": "data-src/q/c06_ps_main/ch03.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_06/Political_Science/NCERT_Class06_Civics_Samajik_Evam_Rajnitik_Jeevan_Hindi.pdf"
+ },
+ {
+  "vol": "c06_ps_main",
+  "chapter_no": 4,
+  "title_hi": "लोकतांत्रिक सरकार के मुख्य तत्त्व",
+  "pdf_start": 55,
+  "pdf_end": 62,
+  "out": "data-src/q/c06_ps_main/ch04.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_06/Political_Science/NCERT_Class06_Civics_Samajik_Evam_Rajnitik_Jeevan_Hindi.pdf"
+ },
+ {
+  "vol": "c06_ps_main",
+  "chapter_no": 5,
+  "title_hi": "पंचायती राज",
+  "pdf_start": 65,
+  "pdf_end": 72,
+  "out": "data-src/q/c06_ps_main/ch05.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_06/Political_Science/NCERT_Class06_Civics_Samajik_Evam_Rajnitik_Jeevan_Hindi.pdf"
+ },
+ {
+  "vol": "c06_ps_main",
+  "chapter_no": 6,
+  "title_hi": "गाँव का प्रशासन",
+  "pdf_start": 73,
+  "pdf_end": 80,
+  "out": "data-src/q/c06_ps_main/ch06.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_06/Political_Science/NCERT_Class06_Civics_Samajik_Evam_Rajnitik_Jeevan_Hindi.pdf"
+ },
+ {
+  "vol": "c06_ps_main",
+  "chapter_no": 7,
+  "title_hi": "नगर प्रशासन",
+  "pdf_start": 81,
+  "pdf_end": 90,
+  "out": "data-src/q/c06_ps_main/ch07.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_06/Political_Science/NCERT_Class06_Civics_Samajik_Evam_Rajnitik_Jeevan_Hindi.pdf"
+ },
+ {
+  "vol": "c06_ps_main",
+  "chapter_no": 8,
+  "title_hi": "ग्रामीण क्षेत्र में आजीविका",
+  "pdf_start": 93,
+  "pdf_end": 103,
+  "out": "data-src/q/c06_ps_main/ch08.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_06/Political_Science/NCERT_Class06_Civics_Samajik_Evam_Rajnitik_Jeevan_Hindi.pdf"
+ },
+ {
+  "vol": "c06_ps_main",
+  "chapter_no": 9,
+  "title_hi": "शहरी क्षेत्र में आजीविका",
+  "pdf_start": 104,
+  "pdf_end": 115,
+  "out": "data-src/q/c06_ps_main/ch09.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_06/Political_Science/NCERT_Class06_Civics_Samajik_Evam_Rajnitik_Jeevan_Hindi.pdf"
+ },
+ {
+  "vol": "c07_hist_main",
+  "chapter_no": 1,
+  "title_hi": "हज़ार वर्षों के दौरान हुए परिवर्तनों की पड़ताल",
+  "pdf_start": 15,
+  "pdf_end": 29,
+  "out": "data-src/q/c07_hist_main/ch01.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_07/History/NCERT_Class07_History_Hamare_Ateet-II_Hindi.pdf"
+ },
+ {
+  "vol": "c07_hist_main",
+  "chapter_no": 2,
+  "title_hi": "नये राजा और उनके राज्य",
+  "pdf_start": 30,
+  "pdf_end": 43,
+  "out": "data-src/q/c07_hist_main/ch02.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_07/History/NCERT_Class07_History_Hamare_Ateet-II_Hindi.pdf"
+ },
+ {
+  "vol": "c07_hist_main",
+  "chapter_no": 3,
+  "title_hi": "दिल्ली के सुलतान",
+  "pdf_start": 44,
+  "pdf_end": 58,
+  "out": "data-src/q/c07_hist_main/ch03.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_07/History/NCERT_Class07_History_Hamare_Ateet-II_Hindi.pdf"
+ },
+ {
+  "vol": "c07_hist_main",
+  "chapter_no": 4,
+  "title_hi": "मुग़ल साम्राज्य",
+  "pdf_start": 59,
+  "pdf_end": 73,
+  "out": "data-src/q/c07_hist_main/ch04.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_07/History/NCERT_Class07_History_Hamare_Ateet-II_Hindi.pdf"
+ },
+ {
+  "vol": "c07_hist_main",
+  "chapter_no": 5,
+  "title_hi": "शासक और इमारतें",
+  "pdf_start": 74,
+  "pdf_end": 88,
+  "out": "data-src/q/c07_hist_main/ch05.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_07/History/NCERT_Class07_History_Hamare_Ateet-II_Hindi.pdf"
+ },
+ {
+  "vol": "c07_hist_main",
+  "chapter_no": 6,
+  "title_hi": "नगर, व्यापारी और शिल्पीजन",
+  "pdf_start": 89,
+  "pdf_end": 104,
+  "out": "data-src/q/c07_hist_main/ch06.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_07/History/NCERT_Class07_History_Hamare_Ateet-II_Hindi.pdf"
+ },
+ {
+  "vol": "c07_hist_main",
+  "chapter_no": 7,
+  "title_hi": "जनजातियाँ, खानाबदोश और एक जगह बसे हुए समुदाय",
+  "pdf_start": 105,
+  "pdf_end": 117,
+  "out": "data-src/q/c07_hist_main/ch07.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_07/History/NCERT_Class07_History_Hamare_Ateet-II_Hindi.pdf"
+ },
+ {
+  "vol": "c07_hist_main",
+  "chapter_no": 8,
+  "title_hi": "ईश्वर से अनुराग",
+  "pdf_start": 118,
+  "pdf_end": 135,
+  "out": "data-src/q/c07_hist_main/ch08.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_07/History/NCERT_Class07_History_Hamare_Ateet-II_Hindi.pdf"
+ },
+ {
+  "vol": "c07_hist_main",
+  "chapter_no": 9,
+  "title_hi": "क्षेत्रीय संस्कृतियों का निर्माण",
+  "pdf_start": 136,
+  "pdf_end": 151,
+  "out": "data-src/q/c07_hist_main/ch09.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_07/History/NCERT_Class07_History_Hamare_Ateet-II_Hindi.pdf"
+ },
+ {
+  "vol": "c07_hist_main",
+  "chapter_no": 10,
+  "title_hi": "अठारहवीं शताब्दी में नए राजनीतिक गठन",
+  "pdf_start": 152,
+  "pdf_end": 168,
+  "out": "data-src/q/c07_hist_main/ch10.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_07/History/NCERT_Class07_History_Hamare_Ateet-II_Hindi.pdf"
+ },
+ {
+  "vol": "c07_ps_main",
+  "chapter_no": 0,
+  "title_hi": "भारत का संविधान (उद्देशिका और नागरिकों के मूल कर्तव्य)",
+  "pdf_start": 15,
+  "pdf_end": 16,
+  "out": "data-src/q/c07_ps_main/ch00.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_07/Political_Science/NCERT_Class07_Civics_Samajik_aur_Rajniti_Jeevan-II_Hindi.pdf"
+ },
+ {
+  "vol": "c07_ps_main",
+  "chapter_no": 1,
+  "title_hi": "समानता",
+  "pdf_start": 20,
+  "pdf_end": 31,
+  "out": "data-src/q/c07_ps_main/ch01.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_07/Political_Science/NCERT_Class07_Civics_Samajik_aur_Rajniti_Jeevan-II_Hindi.pdf"
+ },
+ {
+  "vol": "c07_ps_main",
+  "chapter_no": 2,
+  "title_hi": "स्वास्थ्य में सरकार की भूमिका",
+  "pdf_start": 34,
+  "pdf_end": 45,
+  "out": "data-src/q/c07_ps_main/ch02.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_07/Political_Science/NCERT_Class07_Civics_Samajik_aur_Rajniti_Jeevan-II_Hindi.pdf"
+ },
+ {
+  "vol": "c07_ps_main",
+  "chapter_no": 3,
+  "title_hi": "राज्य शासन कैसे काम करता है",
+  "pdf_start": 46,
+  "pdf_end": 57,
+  "out": "data-src/q/c07_ps_main/ch03.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_07/Political_Science/NCERT_Class07_Civics_Samajik_aur_Rajniti_Jeevan-II_Hindi.pdf"
+ },
+ {
+  "vol": "c07_ps_main",
+  "chapter_no": 4,
+  "title_hi": "लड़के और लड़कियों के रूप में बड़ा होना",
+  "pdf_start": 60,
+  "pdf_end": 70,
+  "out": "data-src/q/c07_ps_main/ch04.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_07/Political_Science/NCERT_Class07_Civics_Samajik_aur_Rajniti_Jeevan-II_Hindi.pdf"
+ },
+ {
+  "vol": "c07_ps_main",
+  "chapter_no": 5,
+  "title_hi": "औरतों ने बदली दुनिया",
+  "pdf_start": 71,
+  "pdf_end": 84,
+  "out": "data-src/q/c07_ps_main/ch05.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_07/Political_Science/NCERT_Class07_Civics_Samajik_aur_Rajniti_Jeevan-II_Hindi.pdf"
+ },
+ {
+  "vol": "c07_ps_main",
+  "chapter_no": 6,
+  "title_hi": "संचार माध्यमों को समझना",
+  "pdf_start": 87,
+  "pdf_end": 96,
+  "out": "data-src/q/c07_ps_main/ch06.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_07/Political_Science/NCERT_Class07_Civics_Samajik_aur_Rajniti_Jeevan-II_Hindi.pdf"
+ },
+ {
+  "vol": "c07_ps_main",
+  "chapter_no": 7,
+  "title_hi": "हमारे आस-पास के बाज़ार",
+  "pdf_start": 99,
+  "pdf_end": 108,
+  "out": "data-src/q/c07_ps_main/ch07.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_07/Political_Science/NCERT_Class07_Civics_Samajik_aur_Rajniti_Jeevan-II_Hindi.pdf"
+ },
+ {
+  "vol": "c07_ps_main",
+  "chapter_no": 8,
+  "title_hi": "बाज़ार में एक कमीज़",
+  "pdf_start": 109,
+  "pdf_end": 118,
+  "out": "data-src/q/c07_ps_main/ch08.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_07/Political_Science/NCERT_Class07_Civics_Samajik_aur_Rajniti_Jeevan-II_Hindi.pdf"
+ },
+ {
+  "vol": "c07_ps_main",
+  "chapter_no": 9,
+  "title_hi": "समानता के लिए संघर्ष",
+  "pdf_start": 119,
+  "pdf_end": 126,
+  "out": "data-src/q/c07_ps_main/ch09.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_07/Political_Science/NCERT_Class07_Civics_Samajik_aur_Rajniti_Jeevan-II_Hindi.pdf"
+ },
+ {
+  "vol": "c08_hist_part1",
+  "chapter_no": 1,
+  "title_hi": "कैसे, कब और कहाँ",
+  "pdf_start": 11,
+  "pdf_end": 18,
+  "out": "data-src/q/c08_hist_part1/ch01.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_08/History/NCERT_Class08_History_Hamare_Atit-III_Part1_Hindi.pdf"
+ },
+ {
+  "vol": "c08_hist_part1",
+  "chapter_no": 2,
+  "title_hi": "व्यापार से साम्राज्य तक कंपनी की सत्ता स्थापित होती है",
+  "pdf_start": 19,
+  "pdf_end": 35,
+  "out": "data-src/q/c08_hist_part1/ch02.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_08/History/NCERT_Class08_History_Hamare_Atit-III_Part1_Hindi.pdf"
+ },
+ {
+  "vol": "c08_hist_part1",
+  "chapter_no": 3,
+  "title_hi": "ग्रामीण क्षेत्र पर शासन चलाना",
+  "pdf_start": 36,
+  "pdf_end": 48,
+  "out": "data-src/q/c08_hist_part1/ch03.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_08/History/NCERT_Class08_History_Hamare_Atit-III_Part1_Hindi.pdf"
+ },
+ {
+  "vol": "c08_hist_part1",
+  "chapter_no": 4,
+  "title_hi": "आदिवासी, दीकु और एक स्वर्ण युग की कल्पना",
+  "pdf_start": 49,
+  "pdf_end": 60,
+  "out": "data-src/q/c08_hist_part1/ch04.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_08/History/NCERT_Class08_History_Hamare_Atit-III_Part1_Hindi.pdf"
+ },
+ {
+  "vol": "c08_hist_part1",
+  "chapter_no": 5,
+  "title_hi": "जब जनता बग़ावत करती है 1857 और उसके बाद",
+  "pdf_start": 61,
+  "pdf_end": 74,
+  "out": "data-src/q/c08_hist_part1/ch05.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_08/History/NCERT_Class08_History_Hamare_Atit-III_Part1_Hindi.pdf"
+ },
+ {
+  "vol": "c08_hist_part1",
+  "chapter_no": 6,
+  "title_hi": "बुनकर, लोहा बनाने वाले और फैक्ट्री मालिक",
+  "pdf_start": 75,
+  "pdf_end": 90,
+  "out": "data-src/q/c08_hist_part1/ch06.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_08/History/NCERT_Class08_History_Hamare_Atit-III_Part1_Hindi.pdf"
+ },
+ {
+  "vol": "c08_hist_part1",
+  "chapter_no": 7,
+  "title_hi": "“देशी जनता” को सभ्य बनाना राष्ट्र को शिक्षित करना",
+  "pdf_start": 91,
+  "pdf_end": 103,
+  "out": "data-src/q/c08_hist_part1/ch07.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_08/History/NCERT_Class08_History_Hamare_Atit-III_Part1_Hindi.pdf"
+ },
+ {
+  "vol": "c08_hist_part1",
+  "chapter_no": 8,
+  "title_hi": "महिलाएँ, जाति एवं सुधार",
+  "pdf_start": 104,
+  "pdf_end": 118,
+  "out": "data-src/q/c08_hist_part1/ch08.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_08/History/NCERT_Class08_History_Hamare_Atit-III_Part1_Hindi.pdf"
+ },
+ {
+  "vol": "c08_hist_part1",
+  "chapter_no": 9,
+  "title_hi": "राष्ट्रीय आंदोलन का संघटन : 1870 के दशक से 1947 तक",
+  "pdf_start": 119,
+  "pdf_end": 137,
+  "out": "data-src/q/c08_hist_part1/ch09.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_08/History/NCERT_Class08_History_Hamare_Atit-III_Part1_Hindi.pdf"
+ },
+ {
+  "vol": "c08_hist_part1",
+  "chapter_no": 10,
+  "title_hi": "स्वतंत्रता के बाद",
+  "pdf_start": 138,
+  "pdf_end": 151,
+  "out": "data-src/q/c08_hist_part1/ch10.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_08/History/NCERT_Class08_History_Hamare_Atit-III_Part1_Hindi.pdf"
+ },
+ {
+  "vol": "c08_ps_main",
+  "chapter_no": 1,
+  "title_hi": "भारतीय संविधान",
+  "pdf_start": 15,
+  "pdf_end": 27,
+  "out": "data-src/q/c08_ps_main/ch01.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_08/Political_Science/NCERT_Class08_Civics_Samajik_Evam_Rajnitik_Jeevan-III_Hindi.pdf"
+ },
+ {
+  "vol": "c08_ps_main",
+  "chapter_no": 2,
+  "title_hi": "धर्मनिरपेक्षता की समझ",
+  "pdf_start": 28,
+  "pdf_end": 37,
+  "out": "data-src/q/c08_ps_main/ch02.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_08/Political_Science/NCERT_Class08_Civics_Samajik_Evam_Rajnitik_Jeevan-III_Hindi.pdf"
+ },
+ {
+  "vol": "c08_ps_main",
+  "chapter_no": 3,
+  "title_hi": "हमें संसद क्यों चाहिए?",
+  "pdf_start": 40,
+  "pdf_end": 51,
+  "out": "data-src/q/c08_ps_main/ch03.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_08/Political_Science/NCERT_Class08_Civics_Samajik_Evam_Rajnitik_Jeevan-III_Hindi.pdf"
+ },
+ {
+  "vol": "c08_ps_main",
+  "chapter_no": 4,
+  "title_hi": "कानूनों की समझ",
+  "pdf_start": 52,
+  "pdf_end": 61,
+  "out": "data-src/q/c08_ps_main/ch04.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_08/Political_Science/NCERT_Class08_Civics_Samajik_Evam_Rajnitik_Jeevan-III_Hindi.pdf"
+ },
+ {
+  "vol": "c08_ps_main",
+  "chapter_no": 5,
+  "title_hi": "न्यायपालिका",
+  "pdf_start": 64,
+  "pdf_end": 75,
+  "out": "data-src/q/c08_ps_main/ch05.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_08/Political_Science/NCERT_Class08_Civics_Samajik_Evam_Rajnitik_Jeevan-III_Hindi.pdf"
+ },
+ {
+  "vol": "c08_ps_main",
+  "chapter_no": 6,
+  "title_hi": "हमारी आपराधिक न्याय प्रणाली",
+  "pdf_start": 76,
+  "pdf_end": 87,
+  "out": "data-src/q/c08_ps_main/ch06.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_08/Political_Science/NCERT_Class08_Civics_Samajik_Evam_Rajnitik_Jeevan-III_Hindi.pdf"
+ },
+ {
+  "vol": "c08_ps_main",
+  "chapter_no": 7,
+  "title_hi": "हाशियाकरण की समझ",
+  "pdf_start": 90,
+  "pdf_end": 103,
+  "out": "data-src/q/c08_ps_main/ch07.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_08/Political_Science/NCERT_Class08_Civics_Samajik_Evam_Rajnitik_Jeevan-III_Hindi.pdf"
+ },
+ {
+  "vol": "c08_ps_main",
+  "chapter_no": 8,
+  "title_hi": "हाशियाकरण से निपटना",
+  "pdf_start": 104,
+  "pdf_end": 113,
+  "out": "data-src/q/c08_ps_main/ch08.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_08/Political_Science/NCERT_Class08_Civics_Samajik_Evam_Rajnitik_Jeevan-III_Hindi.pdf"
+ },
+ {
+  "vol": "c08_ps_main",
+  "chapter_no": 9,
+  "title_hi": "जनसुविधाएँ",
+  "pdf_start": 116,
+  "pdf_end": 129,
+  "out": "data-src/q/c08_ps_main/ch09.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_08/Political_Science/NCERT_Class08_Civics_Samajik_Evam_Rajnitik_Jeevan-III_Hindi.pdf"
+ },
+ {
+  "vol": "c08_ps_main",
+  "chapter_no": 10,
+  "title_hi": "कानून और सामाजिक न्याय",
+  "pdf_start": 130,
+  "pdf_end": 142,
+  "out": "data-src/q/c08_ps_main/ch10.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_08/Political_Science/NCERT_Class08_Civics_Samajik_Evam_Rajnitik_Jeevan-III_Hindi.pdf"
+ },
+ {
+  "vol": "c09_hist_main",
+  "chapter_no": 1,
+  "title_hi": "फ़्रांसीसी क्रांति",
+  "pdf_start": 13,
+  "pdf_end": 34,
+  "out": "data-src/q/c09_hist_main/ch01.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_09/History/NCERT_Class09_History_Bharat_Aur_Samkalin_Vishwa-I_Hindi.pdf"
+ },
+ {
+  "vol": "c09_hist_main",
+  "chapter_no": 2,
+  "title_hi": "यूरोप में समाजवाद एवं रूसी क्रांति",
+  "pdf_start": 35,
+  "pdf_end": 58,
+  "out": "data-src/q/c09_hist_main/ch02.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_09/History/NCERT_Class09_History_Bharat_Aur_Samkalin_Vishwa-I_Hindi.pdf"
+ },
+ {
+  "vol": "c09_hist_main",
+  "chapter_no": 3,
+  "title_hi": "नात्सीवाद और हिटलर का उदय",
+  "pdf_start": 59,
+  "pdf_end": 84,
+  "out": "data-src/q/c09_hist_main/ch03.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_09/History/NCERT_Class09_History_Bharat_Aur_Samkalin_Vishwa-I_Hindi.pdf"
+ },
+ {
+  "vol": "c09_hist_main",
+  "chapter_no": 4,
+  "title_hi": "वन्य-समाज और उपनिवेशवाद",
+  "pdf_start": 87,
+  "pdf_end": 106,
+  "out": "data-src/q/c09_hist_main/ch04.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_09/History/NCERT_Class09_History_Bharat_Aur_Samkalin_Vishwa-I_Hindi.pdf"
+ },
+ {
+  "vol": "c09_hist_main",
+  "chapter_no": 5,
+  "title_hi": "आधुनिक विश्व में चरवाहे",
+  "pdf_start": 107,
+  "pdf_end": 126,
+  "out": "data-src/q/c09_hist_main/ch05.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_09/History/NCERT_Class09_History_Bharat_Aur_Samkalin_Vishwa-I_Hindi.pdf"
+ },
+ {
+  "vol": "c09_ps_main",
+  "chapter_no": 0,
+  "title_hi": "भारत का संविधान — उद्देशिका",
+  "pdf_start": 14,
+  "pdf_end": 14,
+  "out": "data-src/q/c09_ps_main/ch00.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_09/Political_Science/NCERT_Class09_Political_Science_Loktantrik_Rajniti-I_Hindi.pdf"
+ },
+ {
+  "vol": "c09_ps_main",
+  "chapter_no": 1,
+  "title_hi": "लोकतंत्र क्या? लोकतंत्र क्यों?",
+  "pdf_start": 15,
+  "pdf_end": 33,
+  "out": "data-src/q/c09_ps_main/ch01.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_09/Political_Science/NCERT_Class09_Political_Science_Loktantrik_Rajniti-I_Hindi.pdf"
+ },
+ {
+  "vol": "c09_ps_main",
+  "chapter_no": 2,
+  "title_hi": "संविधान निर्माण",
+  "pdf_start": 34,
+  "pdf_end": 49,
+  "out": "data-src/q/c09_ps_main/ch02.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_09/Political_Science/NCERT_Class09_Political_Science_Loktantrik_Rajniti-I_Hindi.pdf"
+ },
+ {
+  "vol": "c09_ps_main",
+  "chapter_no": 3,
+  "title_hi": "चुनावी राजनीति",
+  "pdf_start": 50,
+  "pdf_end": 73,
+  "out": "data-src/q/c09_ps_main/ch03.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_09/Political_Science/NCERT_Class09_Political_Science_Loktantrik_Rajniti-I_Hindi.pdf"
+ },
+ {
+  "vol": "c09_ps_main",
+  "chapter_no": 4,
+  "title_hi": "संस्थाओं का कामकाज",
+  "pdf_start": 74,
+  "pdf_end": 93,
+  "out": "data-src/q/c09_ps_main/ch04.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_09/Political_Science/NCERT_Class09_Political_Science_Loktantrik_Rajniti-I_Hindi.pdf"
+ },
+ {
+  "vol": "c09_ps_main",
+  "chapter_no": 5,
+  "title_hi": "लोकतांत्रिक अधिकार",
+  "pdf_start": 94,
+  "pdf_end": 112,
+  "out": "data-src/q/c09_ps_main/ch05.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_09/Political_Science/NCERT_Class09_Political_Science_Loktantrik_Rajniti-I_Hindi.pdf"
+ },
+ {
+  "vol": "c10_hist_main",
+  "chapter_no": 0,
+  "title_hi": "परिचय",
+  "pdf_start": 9,
+  "pdf_end": 10,
+  "out": "data-src/q/c10_hist_main/ch00.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_10/History/NCERT_Class10_History_Bharat_Aur_Samakalin_Vishwa-II_Hindi.pdf"
+ },
+ {
+  "vol": "c10_hist_main",
+  "chapter_no": 1,
+  "title_hi": "यूरोप में राष्ट्रवाद का उदय",
+  "pdf_start": 15,
+  "pdf_end": 40,
+  "out": "data-src/q/c10_hist_main/ch01.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_10/History/NCERT_Class10_History_Bharat_Aur_Samakalin_Vishwa-II_Hindi.pdf"
+ },
+ {
+  "vol": "c10_hist_main",
+  "chapter_no": 2,
+  "title_hi": "भारत में राष्ट्रवाद",
+  "pdf_start": 41,
+  "pdf_end": 62,
+  "out": "data-src/q/c10_hist_main/ch02.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_10/History/NCERT_Class10_History_Bharat_Aur_Samakalin_Vishwa-II_Hindi.pdf"
+ },
+ {
+  "vol": "c10_hist_main",
+  "chapter_no": 3,
+  "title_hi": "भूमंडलीकृत विश्व का बनना",
+  "pdf_start": 65,
+  "pdf_end": 90,
+  "out": "data-src/q/c10_hist_main/ch03.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_10/History/NCERT_Class10_History_Bharat_Aur_Samakalin_Vishwa-II_Hindi.pdf"
+ },
+ {
+  "vol": "c10_hist_main",
+  "chapter_no": 4,
+  "title_hi": "औद्योगीकरण का युग",
+  "pdf_start": 91,
+  "pdf_end": 114,
+  "out": "data-src/q/c10_hist_main/ch04.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_10/History/NCERT_Class10_History_Bharat_Aur_Samakalin_Vishwa-II_Hindi.pdf"
+ },
+ {
+  "vol": "c10_hist_main",
+  "chapter_no": 5,
+  "title_hi": "मुद्रण संस्कृति और आधुनिक दुनिया",
+  "pdf_start": 117,
+  "pdf_end": 140,
+  "out": "data-src/q/c10_hist_main/ch05.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_10/History/NCERT_Class10_History_Bharat_Aur_Samakalin_Vishwa-II_Hindi.pdf"
+ },
+ {
+  "vol": "c10_ps_main",
+  "chapter_no": 0,
+  "title_hi": "भारत का संविधान — उद्देशिका",
+  "pdf_start": 12,
+  "pdf_end": 12,
+  "out": "data-src/q/c10_ps_main/ch00.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_10/Political_Science/NCERT_Class10_Political_Science_Loktantrik_Rajniti-II_Hindi.pdf"
+ },
+ {
+  "vol": "c10_ps_main",
+  "chapter_no": 1,
+  "title_hi": "सत्ता की साझेदारी",
+  "pdf_start": 13,
+  "pdf_end": 24,
+  "out": "data-src/q/c10_ps_main/ch01.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_10/Political_Science/NCERT_Class10_Political_Science_Loktantrik_Rajniti-II_Hindi.pdf"
+ },
+ {
+  "vol": "c10_ps_main",
+  "chapter_no": 2,
+  "title_hi": "संघवाद",
+  "pdf_start": 25,
+  "pdf_end": 40,
+  "out": "data-src/q/c10_ps_main/ch02.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_10/Political_Science/NCERT_Class10_Political_Science_Loktantrik_Rajniti-II_Hindi.pdf"
+ },
+ {
+  "vol": "c10_ps_main",
+  "chapter_no": 3,
+  "title_hi": "लोकतंत्र और विविधता",
+  "pdf_start": 41,
+  "pdf_end": 50,
+  "out": "data-src/q/c10_ps_main/ch03.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_10/Political_Science/NCERT_Class10_Political_Science_Loktantrik_Rajniti-II_Hindi.pdf"
+ },
+ {
+  "vol": "c10_ps_main",
+  "chapter_no": 4,
+  "title_hi": "जाति, धर्म और लैंगिक मसले",
+  "pdf_start": 51,
+  "pdf_end": 68,
+  "out": "data-src/q/c10_ps_main/ch04.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_10/Political_Science/NCERT_Class10_Political_Science_Loktantrik_Rajniti-II_Hindi.pdf"
+ },
+ {
+  "vol": "c10_ps_main",
+  "chapter_no": 5,
+  "title_hi": "जन-संघर्ष और आंदोलन",
+  "pdf_start": 69,
+  "pdf_end": 82,
+  "out": "data-src/q/c10_ps_main/ch05.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_10/Political_Science/NCERT_Class10_Political_Science_Loktantrik_Rajniti-II_Hindi.pdf"
+ },
+ {
+  "vol": "c10_ps_main",
+  "chapter_no": 6,
+  "title_hi": "राजनीतिक दल",
+  "pdf_start": 83,
+  "pdf_end": 100,
+  "out": "data-src/q/c10_ps_main/ch06.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_10/Political_Science/NCERT_Class10_Political_Science_Loktantrik_Rajniti-II_Hindi.pdf"
+ },
+ {
+  "vol": "c10_ps_main",
+  "chapter_no": 7,
+  "title_hi": "लोकतंत्र के परिणाम",
+  "pdf_start": 101,
+  "pdf_end": 112,
+  "out": "data-src/q/c10_ps_main/ch07.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_10/Political_Science/NCERT_Class10_Political_Science_Loktantrik_Rajniti-II_Hindi.pdf"
+ },
+ {
+  "vol": "c10_ps_main",
+  "chapter_no": 8,
+  "title_hi": "लोकतंत्र की चुनौतियाँ",
+  "pdf_start": 113,
+  "pdf_end": 124,
+  "out": "data-src/q/c10_ps_main/ch08.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_10/Political_Science/NCERT_Class10_Political_Science_Loktantrik_Rajniti-II_Hindi.pdf"
+ },
+ {
+  "vol": "c11_hist_main",
+  "chapter_no": 0,
+  "title_hi": "विश्व इतिहास का अध्ययन",
+  "pdf_start": 5,
+  "pdf_end": 6,
+  "out": "data-src/q/c11_hist_main/ch00.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_11/History/NCERT_Class11_History_Vishwa_Itihas_Ke_Kuch_Vishay_Hindi.pdf"
+ },
+ {
+  "vol": "c11_hist_main",
+  "chapter_no": 1,
+  "title_hi": "समय की शुरुआत से",
+  "pdf_start": 18,
+  "pdf_end": 38,
+  "out": "data-src/q/c11_hist_main/ch01.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_11/History/NCERT_Class11_History_Vishwa_Itihas_Ke_Kuch_Vishay_Hindi.pdf"
+ },
+ {
+  "vol": "c11_hist_main",
+  "chapter_no": 2,
+  "title_hi": "लेखन कला और शहरी जीवन",
+  "pdf_start": 39,
+  "pdf_end": 58,
+  "out": "data-src/q/c11_hist_main/ch02.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_11/History/NCERT_Class11_History_Vishwa_Itihas_Ke_Kuch_Vishay_Hindi.pdf"
+ },
+ {
+  "vol": "c11_hist_main",
+  "chapter_no": 3,
+  "title_hi": "तीन महाद्वीपों में फैला हुआ साम्राज्य",
+  "pdf_start": 68,
+  "pdf_end": 86,
+  "out": "data-src/q/c11_hist_main/ch03.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_11/History/NCERT_Class11_History_Vishwa_Itihas_Ke_Kuch_Vishay_Hindi.pdf"
+ },
+ {
+  "vol": "c11_hist_main",
+  "chapter_no": 4,
+  "title_hi": "इस्लाम का उदय और विस्तार–लगभग 570-1200 ई.",
+  "pdf_start": 87,
+  "pdf_end": 113,
+  "out": "data-src/q/c11_hist_main/ch04.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_11/History/NCERT_Class11_History_Vishwa_Itihas_Ke_Kuch_Vishay_Hindi.pdf"
+ },
+ {
+  "vol": "c11_hist_main",
+  "chapter_no": 5,
+  "title_hi": "यायावर साम्राज्य",
+  "pdf_start": 114,
+  "pdf_end": 132,
+  "out": "data-src/q/c11_hist_main/ch05.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_11/History/NCERT_Class11_History_Vishwa_Itihas_Ke_Kuch_Vishay_Hindi.pdf"
+ },
+ {
+  "vol": "c11_hist_main",
+  "chapter_no": 6,
+  "title_hi": "तीन वर्ग",
+  "pdf_start": 142,
+  "pdf_end": 161,
+  "out": "data-src/q/c11_hist_main/ch06.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_11/History/NCERT_Class11_History_Vishwa_Itihas_Ke_Kuch_Vishay_Hindi.pdf"
+ },
+ {
+  "vol": "c11_hist_main",
+  "chapter_no": 7,
+  "title_hi": "बदलती हुई सांस्कृतिक परंपराएँ",
+  "pdf_start": 162,
+  "pdf_end": 177,
+  "out": "data-src/q/c11_hist_main/ch07.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_11/History/NCERT_Class11_History_Vishwa_Itihas_Ke_Kuch_Vishay_Hindi.pdf"
+ },
+ {
+  "vol": "c11_hist_main",
+  "chapter_no": 8,
+  "title_hi": "संस्कृतियों का टकराव",
+  "pdf_start": 178,
+  "pdf_end": 194,
+  "out": "data-src/q/c11_hist_main/ch08.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_11/History/NCERT_Class11_History_Vishwa_Itihas_Ke_Kuch_Vishay_Hindi.pdf"
+ },
+ {
+  "vol": "c11_hist_main",
+  "chapter_no": 9,
+  "title_hi": "औद्योगिक क्रांति",
+  "pdf_start": 206,
+  "pdf_end": 222,
+  "out": "data-src/q/c11_hist_main/ch09.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_11/History/NCERT_Class11_History_Vishwa_Itihas_Ke_Kuch_Vishay_Hindi.pdf"
+ },
+ {
+  "vol": "c11_hist_main",
+  "chapter_no": 10,
+  "title_hi": "मूल निवासियों का विस्थापन",
+  "pdf_start": 223,
+  "pdf_end": 240,
+  "out": "data-src/q/c11_hist_main/ch10.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_11/History/NCERT_Class11_History_Vishwa_Itihas_Ke_Kuch_Vishay_Hindi.pdf"
+ },
+ {
+  "vol": "c11_hist_main",
+  "chapter_no": 11,
+  "title_hi": "आधुनिकीकरण के रास्ते",
+  "pdf_start": 241,
+  "pdf_end": 269,
+  "out": "data-src/q/c11_hist_main/ch11.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_11/History/NCERT_Class11_History_Vishwa_Itihas_Ke_Kuch_Vishay_Hindi.pdf"
+ },
+ {
+  "vol": "c11_ps_part1",
+  "chapter_no": 1,
+  "title_hi": "राजनीतिक सिद्धांत – एक परिचय",
+  "pdf_start": 13,
+  "pdf_end": 28,
+  "out": "data-src/q/c11_ps_part1/ch01.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_11/Political_Science/NCERT_Class11_Political_Science_Part1_Rajneeti_Sidhant_Hindi.pdf"
+ },
+ {
+  "vol": "c11_ps_part1",
+  "chapter_no": 2,
+  "title_hi": "स्वतंत्रता",
+  "pdf_start": 29,
+  "pdf_end": 42,
+  "out": "data-src/q/c11_ps_part1/ch02.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_11/Political_Science/NCERT_Class11_Political_Science_Part1_Rajneeti_Sidhant_Hindi.pdf"
+ },
+ {
+  "vol": "c11_ps_part1",
+  "chapter_no": 3,
+  "title_hi": "समानता",
+  "pdf_start": 43,
+  "pdf_end": 63,
+  "out": "data-src/q/c11_ps_part1/ch03.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_11/Political_Science/NCERT_Class11_Political_Science_Part1_Rajneeti_Sidhant_Hindi.pdf"
+ },
+ {
+  "vol": "c11_ps_part1",
+  "chapter_no": 4,
+  "title_hi": "सामाजिक न्याय",
+  "pdf_start": 64,
+  "pdf_end": 76,
+  "out": "data-src/q/c11_ps_part1/ch04.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_11/Political_Science/NCERT_Class11_Political_Science_Part1_Rajneeti_Sidhant_Hindi.pdf"
+ },
+ {
+  "vol": "c11_ps_part1",
+  "chapter_no": 5,
+  "title_hi": "अधिकार",
+  "pdf_start": 77,
+  "pdf_end": 88,
+  "out": "data-src/q/c11_ps_part1/ch05.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_11/Political_Science/NCERT_Class11_Political_Science_Part1_Rajneeti_Sidhant_Hindi.pdf"
+ },
+ {
+  "vol": "c11_ps_part1",
+  "chapter_no": 6,
+  "title_hi": "नागरिकता",
+  "pdf_start": 89,
+  "pdf_end": 105,
+  "out": "data-src/q/c11_ps_part1/ch06.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_11/Political_Science/NCERT_Class11_Political_Science_Part1_Rajneeti_Sidhant_Hindi.pdf"
+ },
+ {
+  "vol": "c11_ps_part1",
+  "chapter_no": 7,
+  "title_hi": "राष्ट्रवाद",
+  "pdf_start": 106,
+  "pdf_end": 118,
+  "out": "data-src/q/c11_ps_part1/ch07.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_11/Political_Science/NCERT_Class11_Political_Science_Part1_Rajneeti_Sidhant_Hindi.pdf"
+ },
+ {
+  "vol": "c11_ps_part1",
+  "chapter_no": 8,
+  "title_hi": "धर्मनिरपेक्षता",
+  "pdf_start": 119,
+  "pdf_end": 136,
+  "out": "data-src/q/c11_ps_part1/ch08.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_11/Political_Science/NCERT_Class11_Political_Science_Part1_Rajneeti_Sidhant_Hindi.pdf"
+ },
+ {
+  "vol": "c11_ps_part1",
+  "chapter_no": 9,
+  "title_hi": "शांति",
+  "pdf_start": 137,
+  "pdf_end": 149,
+  "out": "data-src/q/c11_ps_part1/ch09.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_11/Political_Science/NCERT_Class11_Political_Science_Part1_Rajneeti_Sidhant_Hindi.pdf"
+ },
+ {
+  "vol": "c11_ps_part1",
+  "chapter_no": 10,
+  "title_hi": "विकास",
+  "pdf_start": 150,
+  "pdf_end": 164,
+  "out": "data-src/q/c11_ps_part1/ch10.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_11/Political_Science/NCERT_Class11_Political_Science_Part1_Rajneeti_Sidhant_Hindi.pdf"
+ },
+ {
+  "vol": "c11_ps_part2",
+  "chapter_no": 1,
+  "title_hi": "संविधान – क्यों और कैसे?",
+  "pdf_start": 15,
+  "pdf_end": 39,
+  "out": "data-src/q/c11_ps_part2/ch01.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_11/Political_Science/NCERT_Class11_Political_Science_Part2_Bharat_Ka_Samvidhan_Hindi.pdf"
+ },
+ {
+  "vol": "c11_ps_part2",
+  "chapter_no": 2,
+  "title_hi": "भारतीय संविधान में अधिकार",
+  "pdf_start": 40,
+  "pdf_end": 64,
+  "out": "data-src/q/c11_ps_part2/ch02.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_11/Political_Science/NCERT_Class11_Political_Science_Part2_Bharat_Ka_Samvidhan_Hindi.pdf"
+ },
+ {
+  "vol": "c11_ps_part2",
+  "chapter_no": 3,
+  "title_hi": "चुनाव और प्रतिनिधित्व",
+  "pdf_start": 65,
+  "pdf_end": 91,
+  "out": "data-src/q/c11_ps_part2/ch03.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_11/Political_Science/NCERT_Class11_Political_Science_Part2_Bharat_Ka_Samvidhan_Hindi.pdf"
+ },
+ {
+  "vol": "c11_ps_part2",
+  "chapter_no": 4,
+  "title_hi": "कार्यपालिका",
+  "pdf_start": 92,
+  "pdf_end": 113,
+  "out": "data-src/q/c11_ps_part2/ch04.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_11/Political_Science/NCERT_Class11_Political_Science_Part2_Bharat_Ka_Samvidhan_Hindi.pdf"
+ },
+ {
+  "vol": "c11_ps_part2",
+  "chapter_no": 5,
+  "title_hi": "विधायिका",
+  "pdf_start": 114,
+  "pdf_end": 137,
+  "out": "data-src/q/c11_ps_part2/ch05.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_11/Political_Science/NCERT_Class11_Political_Science_Part2_Bharat_Ka_Samvidhan_Hindi.pdf"
+ },
+ {
+  "vol": "c11_ps_part2",
+  "chapter_no": 6,
+  "title_hi": "न्यायपालिका",
+  "pdf_start": 138,
+  "pdf_end": 163,
+  "out": "data-src/q/c11_ps_part2/ch06.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_11/Political_Science/NCERT_Class11_Political_Science_Part2_Bharat_Ka_Samvidhan_Hindi.pdf"
+ },
+ {
+  "vol": "c11_ps_part2",
+  "chapter_no": 7,
+  "title_hi": "संघवाद",
+  "pdf_start": 164,
+  "pdf_end": 189,
+  "out": "data-src/q/c11_ps_part2/ch07.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_11/Political_Science/NCERT_Class11_Political_Science_Part2_Bharat_Ka_Samvidhan_Hindi.pdf"
+ },
+ {
+  "vol": "c11_ps_part2",
+  "chapter_no": 8,
+  "title_hi": "स्थानीय शासन",
+  "pdf_start": 190,
+  "pdf_end": 209,
+  "out": "data-src/q/c11_ps_part2/ch08.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_11/Political_Science/NCERT_Class11_Political_Science_Part2_Bharat_Ka_Samvidhan_Hindi.pdf"
+ },
+ {
+  "vol": "c11_ps_part2",
+  "chapter_no": 9,
+  "title_hi": "संविधान – एक जीवंत दस्तावेज़",
+  "pdf_start": 210,
+  "pdf_end": 233,
+  "out": "data-src/q/c11_ps_part2/ch09.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_11/Political_Science/NCERT_Class11_Political_Science_Part2_Bharat_Ka_Samvidhan_Hindi.pdf"
+ },
+ {
+  "vol": "c11_ps_part2",
+  "chapter_no": 10,
+  "title_hi": "संविधान का राजनीतिक दर्शन",
+  "pdf_start": 234,
+  "pdf_end": 255,
+  "out": "data-src/q/c11_ps_part2/ch10.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_11/Political_Science/NCERT_Class11_Political_Science_Part2_Bharat_Ka_Samvidhan_Hindi.pdf"
+ },
+ {
+  "vol": "c12_hist_part1",
+  "chapter_no": 1,
+  "title_hi": "ईंटें, मनके तथा अस्थियाँ",
+  "pdf_start": 15,
+  "pdf_end": 41,
+  "out": "data-src/q/c12_hist_part1/ch01.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_12/History/NCERT_Class12_History_Bharatiya_Itihas_Ke_Kuchh_Vishay_Part1_Hindi.pdf"
+ },
+ {
+  "vol": "c12_hist_part1",
+  "chapter_no": 2,
+  "title_hi": "राजा, किसान और नगर",
+  "pdf_start": 42,
+  "pdf_end": 66,
+  "out": "data-src/q/c12_hist_part1/ch02.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_12/History/NCERT_Class12_History_Bharatiya_Itihas_Ke_Kuchh_Vishay_Part1_Hindi.pdf"
+ },
+ {
+  "vol": "c12_hist_part1",
+  "chapter_no": 3,
+  "title_hi": "बंधुत्व, जाति तथा वर्ग",
+  "pdf_start": 67,
+  "pdf_end": 95,
+  "out": "data-src/q/c12_hist_part1/ch03.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_12/History/NCERT_Class12_History_Bharatiya_Itihas_Ke_Kuchh_Vishay_Part1_Hindi.pdf"
+ },
+ {
+  "vol": "c12_hist_part1",
+  "chapter_no": 4,
+  "title_hi": "विचारक, विश्वास और इमारतें",
+  "pdf_start": 96,
+  "pdf_end": 127,
+  "out": "data-src/q/c12_hist_part1/ch04.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_12/History/NCERT_Class12_History_Bharatiya_Itihas_Ke_Kuchh_Vishay_Part1_Hindi.pdf"
+ },
+ {
+  "vol": "c12_hist_part2",
+  "chapter_no": 5,
+  "title_hi": "यात्रियों के नज़रिए",
+  "pdf_start": 15,
+  "pdf_end": 39,
+  "out": "data-src/q/c12_hist_part2/ch05.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_12/History/NCERT_Class12_History_Bharatiya_Itihas_Ke_Kuchh_Vishay_Part2_Hindi.pdf"
+ },
+ {
+  "vol": "c12_hist_part2",
+  "chapter_no": 6,
+  "title_hi": "भक्ति-सूफ़ी परंपराएँ",
+  "pdf_start": 40,
+  "pdf_end": 69,
+  "out": "data-src/q/c12_hist_part2/ch06.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_12/History/NCERT_Class12_History_Bharatiya_Itihas_Ke_Kuchh_Vishay_Part2_Hindi.pdf"
+ },
+ {
+  "vol": "c12_hist_part2",
+  "chapter_no": 7,
+  "title_hi": "एक साम्राज्य की राजधानी: विजयनगर",
+  "pdf_start": 70,
+  "pdf_end": 95,
+  "out": "data-src/q/c12_hist_part2/ch07.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_12/History/NCERT_Class12_History_Bharatiya_Itihas_Ke_Kuchh_Vishay_Part2_Hindi.pdf"
+ },
+ {
+  "vol": "c12_hist_part2",
+  "chapter_no": 8,
+  "title_hi": "किसान, ज़मींदार और राज्य",
+  "pdf_start": 96,
+  "pdf_end": 123,
+  "out": "data-src/q/c12_hist_part2/ch08.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_12/History/NCERT_Class12_History_Bharatiya_Itihas_Ke_Kuchh_Vishay_Part2_Hindi.pdf"
+ },
+ {
+  "vol": "c12_hist_part2",
+  "chapter_no": 9,
+  "title_hi": "शासक और इतिवृत्त",
+  "pdf_start": 124,
+  "pdf_end": 154,
+  "out": "data-src/q/c12_hist_part2/ch09.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_12/History/NCERT_Class12_History_Bharatiya_Itihas_Ke_Kuchh_Vishay_Part2_Hindi.pdf"
+ },
+ {
+  "vol": "c12_hist_part3",
+  "chapter_no": 10,
+  "title_hi": "उपनिवेशवाद और देहात",
+  "pdf_start": 13,
+  "pdf_end": 43,
+  "out": "data-src/q/c12_hist_part3/ch10.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_12/History/NCERT_Class12_History_Bharatiya_Itihas_Ke_Kuchh_Vishay_Part3_Hindi.pdf"
+ },
+ {
+  "vol": "c12_hist_part3",
+  "chapter_no": 11,
+  "title_hi": "विद्रोही और राज",
+  "pdf_start": 44,
+  "pdf_end": 71,
+  "out": "data-src/q/c12_hist_part3/ch11.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_12/History/NCERT_Class12_History_Bharatiya_Itihas_Ke_Kuchh_Vishay_Part3_Hindi.pdf"
+ },
+ {
+  "vol": "c12_hist_part3",
+  "chapter_no": 12,
+  "title_hi": "औपनिवेशिक शहर",
+  "pdf_start": 72,
+  "pdf_end": 101,
+  "out": "data-src/q/c12_hist_part3/ch12.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_12/History/NCERT_Class12_History_Bharatiya_Itihas_Ke_Kuchh_Vishay_Part3_Hindi.pdf"
+ },
+ {
+  "vol": "c12_hist_part3",
+  "chapter_no": 13,
+  "title_hi": "महात्मा गाँधी और राष्ट्रीय आंदोलन",
+  "pdf_start": 102,
+  "pdf_end": 131,
+  "out": "data-src/q/c12_hist_part3/ch13.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_12/History/NCERT_Class12_History_Bharatiya_Itihas_Ke_Kuchh_Vishay_Part3_Hindi.pdf"
+ },
+ {
+  "vol": "c12_hist_part3",
+  "chapter_no": 14,
+  "title_hi": "विभाजन को समझना",
+  "pdf_start": 132,
+  "pdf_end": 160,
+  "out": "data-src/q/c12_hist_part3/ch14.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_12/History/NCERT_Class12_History_Bharatiya_Itihas_Ke_Kuchh_Vishay_Part3_Hindi.pdf"
+ },
+ {
+  "vol": "c12_hist_part3",
+  "chapter_no": 15,
+  "title_hi": "संविधान का निर्माण",
+  "pdf_start": 161,
+  "pdf_end": 187,
+  "out": "data-src/q/c12_hist_part3/ch15.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_12/History/NCERT_Class12_History_Bharatiya_Itihas_Ke_Kuchh_Vishay_Part3_Hindi.pdf"
+ },
+ {
+  "vol": "c12_ps_part1",
+  "chapter_no": 1,
+  "title_hi": "शीतयुद्ध का दौर",
+  "pdf_start": 11,
+  "pdf_end": 26,
+  "out": "data-src/q/c12_ps_part1/ch01.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_12/Political_Science/NCERT_Class12_Political_Science_Part1_Samkalin_Vishwa_Rajniti_Hindi.pdf"
+ },
+ {
+  "vol": "c12_ps_part1",
+  "chapter_no": 2,
+  "title_hi": "दो ध्रुवीयता का अंत",
+  "pdf_start": 27,
+  "pdf_end": 40,
+  "out": "data-src/q/c12_ps_part1/ch02.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_12/Political_Science/NCERT_Class12_Political_Science_Part1_Samkalin_Vishwa_Rajniti_Hindi.pdf"
+ },
+ {
+  "vol": "c12_ps_part1",
+  "chapter_no": 3,
+  "title_hi": "समकालीन विश्व में अमरीकी वर्चस्व",
+  "pdf_start": 41,
+  "pdf_end": 60,
+  "out": "data-src/q/c12_ps_part1/ch03.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_12/Political_Science/NCERT_Class12_Political_Science_Part1_Samkalin_Vishwa_Rajniti_Hindi.pdf"
+ },
+ {
+  "vol": "c12_ps_part1",
+  "chapter_no": 4,
+  "title_hi": "सत्ता के वैकल्पिक केंद्र",
+  "pdf_start": 61,
+  "pdf_end": 74,
+  "out": "data-src/q/c12_ps_part1/ch04.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_12/Political_Science/NCERT_Class12_Political_Science_Part1_Samkalin_Vishwa_Rajniti_Hindi.pdf"
+ },
+ {
+  "vol": "c12_ps_part1",
+  "chapter_no": 5,
+  "title_hi": "समकालीन दक्षिण एशिया",
+  "pdf_start": 75,
+  "pdf_end": 90,
+  "out": "data-src/q/c12_ps_part1/ch05.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_12/Political_Science/NCERT_Class12_Political_Science_Part1_Samkalin_Vishwa_Rajniti_Hindi.pdf"
+ },
+ {
+  "vol": "c12_ps_part1",
+  "chapter_no": 6,
+  "title_hi": "अंतर्राष्ट्रीय संगठन",
+  "pdf_start": 91,
+  "pdf_end": 108,
+  "out": "data-src/q/c12_ps_part1/ch06.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_12/Political_Science/NCERT_Class12_Political_Science_Part1_Samkalin_Vishwa_Rajniti_Hindi.pdf"
+ },
+ {
+  "vol": "c12_ps_part1",
+  "chapter_no": 7,
+  "title_hi": "समकालीन विश्व में सुरक्षा",
+  "pdf_start": 109,
+  "pdf_end": 126,
+  "out": "data-src/q/c12_ps_part1/ch07.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_12/Political_Science/NCERT_Class12_Political_Science_Part1_Samkalin_Vishwa_Rajniti_Hindi.pdf"
+ },
+ {
+  "vol": "c12_ps_part1",
+  "chapter_no": 8,
+  "title_hi": "पर्यावरण और प्राकृतिक संसाधन",
+  "pdf_start": 127,
+  "pdf_end": 144,
+  "out": "data-src/q/c12_ps_part1/ch08.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_12/Political_Science/NCERT_Class12_Political_Science_Part1_Samkalin_Vishwa_Rajniti_Hindi.pdf"
+ },
+ {
+  "vol": "c12_ps_part1",
+  "chapter_no": 9,
+  "title_hi": "वैश्वीकरण",
+  "pdf_start": 145,
+  "pdf_end": 158,
+  "out": "data-src/q/c12_ps_part1/ch09.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_12/Political_Science/NCERT_Class12_Political_Science_Part1_Samkalin_Vishwa_Rajniti_Hindi.pdf"
+ },
+ {
+  "vol": "c12_ps_part2",
+  "chapter_no": 1,
+  "title_hi": "राष्ट्र-निर्माण की चुनौतियाँ",
+  "pdf_start": 14,
+  "pdf_end": 37,
+  "out": "data-src/q/c12_ps_part2/ch01.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_12/Political_Science/NCERT_Class12_Political_Science_Part2_Swatantra_Bharat_Mein_Rajniti-II_Hindi.pdf"
+ },
+ {
+  "vol": "c12_ps_part2",
+  "chapter_no": 2,
+  "title_hi": "एक दल के प्रभुत्व का दौर",
+  "pdf_start": 38,
+  "pdf_end": 57,
+  "out": "data-src/q/c12_ps_part2/ch02.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_12/Political_Science/NCERT_Class12_Political_Science_Part2_Swatantra_Bharat_Mein_Rajniti-II_Hindi.pdf"
+ },
+ {
+  "vol": "c12_ps_part2",
+  "chapter_no": 3,
+  "title_hi": "नियोजित विकास की राजनीति",
+  "pdf_start": 58,
+  "pdf_end": 75,
+  "out": "data-src/q/c12_ps_part2/ch03.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_12/Political_Science/NCERT_Class12_Political_Science_Part2_Swatantra_Bharat_Mein_Rajniti-II_Hindi.pdf"
+ },
+ {
+  "vol": "c12_ps_part2",
+  "chapter_no": 4,
+  "title_hi": "भारत के विदेश संबंध",
+  "pdf_start": 76,
+  "pdf_end": 93,
+  "out": "data-src/q/c12_ps_part2/ch04.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_12/Political_Science/NCERT_Class12_Political_Science_Part2_Swatantra_Bharat_Mein_Rajniti-II_Hindi.pdf"
+ },
+ {
+  "vol": "c12_ps_part2",
+  "chapter_no": 5,
+  "title_hi": "कांग्रेस प्रणाली : चुनौतियाँ और पुनर्स्थापना",
+  "pdf_start": 94,
+  "pdf_end": 113,
+  "out": "data-src/q/c12_ps_part2/ch05.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_12/Political_Science/NCERT_Class12_Political_Science_Part2_Swatantra_Bharat_Mein_Rajniti-II_Hindi.pdf"
+ },
+ {
+  "vol": "c12_ps_part2",
+  "chapter_no": 6,
+  "title_hi": "लोकतांत्रिक व्यवस्था का संकट",
+  "pdf_start": 114,
+  "pdf_end": 139,
+  "out": "data-src/q/c12_ps_part2/ch06.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_12/Political_Science/NCERT_Class12_Political_Science_Part2_Swatantra_Bharat_Mein_Rajniti-II_Hindi.pdf"
+ },
+ {
+  "vol": "c12_ps_part2",
+  "chapter_no": 7,
+  "title_hi": "जन आंदोलनों का उदय",
+  "pdf_start": 140,
+  "pdf_end": 159,
+  "out": "data-src/q/c12_ps_part2/ch07.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_12/Political_Science/NCERT_Class12_Political_Science_Part2_Swatantra_Bharat_Mein_Rajniti-II_Hindi.pdf"
+ },
+ {
+  "vol": "c12_ps_part2",
+  "chapter_no": 8,
+  "title_hi": "क्षेत्रीय आकांक्षाएँ",
+  "pdf_start": 160,
+  "pdf_end": 183,
+  "out": "data-src/q/c12_ps_part2/ch08.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_12/Political_Science/NCERT_Class12_Political_Science_Part2_Swatantra_Bharat_Mein_Rajniti-II_Hindi.pdf"
+ },
+ {
+  "vol": "c12_ps_part2",
+  "chapter_no": 9,
+  "title_hi": "भारतीय राजनीति : नए बदलाव",
+  "pdf_start": 184,
+  "pdf_end": 207,
+  "out": "data-src/q/c12_ps_part2/ch09.json",
+  "pdf": "Old_NCERT_Hindi_Books/Class_12/Political_Science/NCERT_Class12_Political_Science_Part2_Swatantra_Bharat_Mein_Rajniti-II_Hindi.pdf"
+ }
+]

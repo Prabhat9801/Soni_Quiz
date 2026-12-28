@@ -1,0 +1,18 @@
+{
+  "vol": "c07_hist_main",
+  "pdf": "Old_NCERT_Hindi_Books/Class_07/History/NCERT_Class07_History_Hamare_Ateet-II_Hindi.pdf",
+  "pdf_pages": 168,
+  "chapters": [
+    {"no": 1, "title_hi": "हज़ार वर्षों के दौरान हुए परिवर्तनों की पड़ताल", "pdf_start": 15, "pdf_end": 29},
+    {"no": 2, "title_hi": "नये राजा और उनके राज्य", "pdf_start": 30, "pdf_end": 43},
+    {"no": 3, "title_hi": "दिल्ली के सुलतान", "pdf_start": 44, "pdf_end": 58},
+    {"no": 4, "title_hi": "मुग़ल साम्राज्य", "pdf_start": 59, "pdf_end": 73},
+    {"no": 5, "title_hi": "शासक और इमारतें", "pdf_start": 74, "pdf_end": 88},
+    {"no": 6, "title_hi": "नगर, व्यापारी और शिल्पीजन", "pdf_start": 89, "pdf_end": 104},
+    {"no": 7, "title_hi": "जनजातियाँ, खानाबदोश और एक जगह बसे हुए समुदाय", "pdf_start": 105, "pdf_end": 117},
+    {"no": 8, "title_hi": "ईश्वर से अनुराग", "pdf_start": 118, "pdf_end": 135},
+    {"no": 9, "title_hi": "क्षेत्रीय संस्कृतियों का निर्माण", "pdf_start": 136, "pdf_end": 151},
+    {"no": 10, "title_hi": "अठारहवीं शताब्दी में नए राजनीतिक गठन", "pdf_start": 152, "pdf_end": 168}
+  ],
+  "notes": "Titles follow the विषय सूची (PDF p.11); chapter headings spell ch2 'नए राजा और उनके राज्य' and ch7 'बसे हुये समुदाय'. PDF page = printed page + 14. No chapter 0: prelims (आमुख, 'इस पुस्तक में') are not teaching content. No appendix or index; ch10 runs to the last page."
+}

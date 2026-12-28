@@ -1,0 +1,14 @@
+{
+  "vol": "c09_ps_main",
+  "pdf": "Old_NCERT_Hindi_Books/Class_09/Political_Science/NCERT_Class09_Political_Science_Loktantrik_Rajniti-I_Hindi.pdf",
+  "pdf_pages": 112,
+  "chapters": [
+    {"no": 0, "title_hi": "भारत का संविधान — उद्देशिका", "pdf_start": 14, "pdf_end": 14},
+    {"no": 1, "title_hi": "लोकतंत्र क्या? लोकतंत्र क्यों?", "pdf_start": 15, "pdf_end": 33},
+    {"no": 2, "title_hi": "संविधान निर्माण", "pdf_start": 34, "pdf_end": 49},
+    {"no": 3, "title_hi": "चुनावी राजनीति", "pdf_start": 50, "pdf_end": 73},
+    {"no": 4, "title_hi": "संस्थाओं का कामकाज", "pdf_start": 74, "pdf_end": 93},
+    {"no": 5, "title_hi": "लोकतांत्रिक अधिकार", "pdf_start": 94, "pdf_end": 112}
+  ],
+  "notes": "PDF page = printed page + 14 for chapter bodies. Chapter 0 is only the Constitution Preamble page; other prelims (आमुख, teacher letter, usage guide, credits) are not teaching content and are excluded. No appendix or index; chapter 5 ends at the last PDF page."
+}

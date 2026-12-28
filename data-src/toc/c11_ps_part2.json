@@ -1,0 +1,18 @@
+{
+  "vol": "c11_ps_part2",
+  "pdf": "Old_NCERT_Hindi_Books/Class_11/Political_Science/NCERT_Class11_Political_Science_Part2_Bharat_Ka_Samvidhan_Hindi.pdf",
+  "pdf_pages": 255,
+  "chapters": [
+    {"no": 1, "title_hi": "संविधान – क्यों और कैसे?", "pdf_start": 15, "pdf_end": 39},
+    {"no": 2, "title_hi": "भारतीय संविधान में अधिकार", "pdf_start": 40, "pdf_end": 64},
+    {"no": 3, "title_hi": "चुनाव और प्रतिनिधित्व", "pdf_start": 65, "pdf_end": 91},
+    {"no": 4, "title_hi": "कार्यपालिका", "pdf_start": 92, "pdf_end": 113},
+    {"no": 5, "title_hi": "विधायिका", "pdf_start": 114, "pdf_end": 137},
+    {"no": 6, "title_hi": "न्यायपालिका", "pdf_start": 138, "pdf_end": 163},
+    {"no": 7, "title_hi": "संघवाद", "pdf_start": 164, "pdf_end": 189},
+    {"no": 8, "title_hi": "स्थानीय शासन", "pdf_start": 190, "pdf_end": 209},
+    {"no": 9, "title_hi": "संविधान – एक जीवंत दस्तावेज़", "pdf_start": 210, "pdf_end": 233},
+    {"no": 10, "title_hi": "संविधान का राजनीतिक दर्शन", "pdf_start": 234, "pdf_end": 255}
+  ],
+  "notes": "All 10 chapters in the विषय-सूची are present (PDF page = printed page + 14, confirmed at every chapter start). Sources differ by page footer: ch1-6 are 2019-2020 copies, ch7-9 are 2021-22 copies, prelims (PDF 1-14) and ch10 are Reprint 2026-27 (not confirmed identical to the pre-2020 edition). No chapter 0: prelims (आमुख, एक चिट्ठी आपके नाम, committee, आभार) are not teaching content; the उद्देशिका (PDF 12) and मूल कर्तव्य (PDF 14) pages are reference pages and were left out. No appendix or index; ch10 runs to the last page."
+}
