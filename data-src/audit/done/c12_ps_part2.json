@@ -1,0 +1,42 @@
+{
+ "vol": "c12_ps_part2",
+ "checked": 80,
+ "issues": [
+  {
+   "id": "c12_ps_part2_ch05_t04_q08",
+   "verdict": "EXPLANATION_WRONG",
+   "book_page": 87,
+   "note": "Book says the dollar went from Rs 5 to Rs 7; keyed option and explanation say 'more than 7'.",
+   "correctIndex": 0,
+   "fix": {
+    "question": "अवमूल्यन के बाद 1 अमरीकी डॉलर की कीमत कितनी हो गई?",
+    "options": [
+     "5 रुपये से बढ़कर 7 रुपये हो गई",
+     "3 रुपये से बढ़कर 5 रुपये हो गई",
+     "7 रुपये से बढ़कर 10 रुपये हो गई",
+     "5 रुपये से घटकर 4 रुपये रह गई"
+    ],
+    "correctIndex": 0,
+    "explanation": "पुस्तक के अनुसार पहले 1 अमरीकी डॉलर की कीमत 5 रुपये थी, जो अवमूल्यन के बाद बढ़कर 7 रुपये हो गई।"
+   }
+  },
+  {
+   "id": "c12_ps_part2_ch06_t16_q01",
+   "verdict": "BAD_OPTIONS",
+   "book_page": 123,
+   "note": "Option with Devi Lal and Jagjivan Ram is also defensible as 'not listed', since the book does not name Devi Lal as a contender.",
+   "correctIndex": 3,
+   "fix": {
+    "question": "1977 में प्रधानमंत्री पद की होड़ में कौन शामिल नहीं बताया गया है?",
+    "options": [
+     "मोरारजी देसाई",
+     "चौधरी चरण सिंह",
+     "जगजीवन राम",
+     "अटल वाजपेयी"
+    ],
+    "correctIndex": 3,
+    "explanation": "प्रधानमंत्री पद की होड़ मोरारजी देसाई, चरण सिंह और जगजीवन राम के बीच थी। अंततः मोरारजी देसाई प्रधानमंत्री बने।"
+   }
+  }
+ ]
+}

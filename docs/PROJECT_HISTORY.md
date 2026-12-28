@@ -32,3 +32,8 @@ Kept current per CLAUDE.md. Newest entries at the bottom.
 2. Accuracy audit of each chapter against the page images (quiz-ITI did this with 32 agents; not yet done here).
 3. App UI: 4-level picker (Class → Subject → Part → Chapter → Topic), progress/“Ab padhne ki zarurat nahi” logic, Galat Notebook. Home/Setup still show Kundan/ITI content.
 4. Human spot-check of numeric questions and of the flagged printed-misprint items.
+
+## Build + sample audit (2026-12-28)
+- `scripts/build-questions.mjs` builds `public/questions/` (manifest tree Class → Subject → Part → Chapter → Topic, and one JSON per chapter). No all-questions.json (28 MB is too big to load; the app loads per chapter).
+- Sample accuracy audit: 8 evenly spaced questions per chapter checked against page images by 18 agents (one per volume). Results in `data-src/audit/done/`; fixes applied via `data-src/audit/apply_audit.mjs`. Full 28,556-question audit NOT done.
+- Final validator: 0 issues, build passes.
