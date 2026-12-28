@@ -2,7 +2,7 @@ import { useEffect, useMemo, useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 import { loadManifest, flattenTopics } from '../data/questionBank'
 import { getAttemptsWithQuestions } from '../db/historyService'
-import { latestAnswers, topicStats, wrongQuestions, COMPLETE_THRESHOLD } from '../lib/progress'
+import { latestAnswers, topicStats, wrongQuestions } from '../lib/progress'
 
 const TIMERS = [
   { label: 'Koi timer nahi', value: null },
@@ -11,15 +11,31 @@ const TIMERS = [
   { label: '60 min', value: 60 * 60 },
 ]
 
-function Badge({ complete, correct, total }) {
-  if (complete) {
-    return <span className="shrink-0 rounded-full bg-emerald-100 px-2 py-0.5 text-xs font-medium text-emerald-800">✅ Ab padhne ki zarurat nahi</span>
-  }
-  if (!total) return null
+const SUBJECT_LABEL = {
+  History: 'इतिहास',
+  'Political Science': 'राजनीति विज्ञान / नागरिक शास्त्र',
+}
+
+function ProgressBar({ done, total }) {
+  const pct = total ? Math.round((done / total) * 100) : 0
   return (
-    <span className="shrink-0 text-xs text-slate-500">
-      {correct}/{total} sahi
-    </span>
+    <div className="h-1.5 w-full rounded-full bg-slate-200 overflow-hidden">
+      <div className="h-full rounded-full bg-emerald-500 transition-all" style={{ width: `${pct}%` }} />
+    </div>
+  )
+}
+
+function Checkbox({ checked, indeterminate, onChange, label, className = '' }) {
+  return (
+    <input
+      type="checkbox"
+      aria-label={label}
+      checked={checked}
+      ref={(el) => { if (el) el.indeterminate = !!indeterminate }}
+      onChange={(e) => onChange(e.target.checked)}
+      onClick={(e) => e.stopPropagation()}
+      className={`h-5 w-5 shrink-0 accent-indigo-600 ${className}`}
+    />
   )
 }
 
@@ -28,10 +44,12 @@ export default function Home() {
   const [manifest, setManifest] = useState(null)
   const [attempts, setAttempts] = useState([])
   const [selected, setSelected] = useState(() => new Set())
+  const [view, setView] = useState({ level: 'classes' }) // classes | class | subject
+  const [partFilter, setPartFilter] = useState('all')
+  const [openChapters, setOpenChapters] = useState(() => new Set())
   const [isExam, setIsExam] = useState(false)
   const [timer, setTimer] = useState(null)
   const [count, setCount] = useState(20)
-  const [openNodes, setOpenNodes] = useState(() => new Set())
 
   useEffect(() => {
     let cancelled = false
@@ -52,24 +70,30 @@ export default function Home() {
   const selectedTopics = useMemo(() => [...selected].map((k) => topicByKey.get(k)).filter(Boolean), [selected, topicByKey])
   const selectedQuestionCount = selectedTopics.reduce((n, t) => n + t.count, 0)
 
-  function toggleSet(keys, on) {
+  if (!manifest) return <div className="py-10 text-center text-slate-500">Loading…</div>
+
+  // ----- helpers -----
+  const summary = (list) => {
+    const total = list.length
+    const done = list.filter((t) => stats[t.key]?.complete).length
+    const q = list.reduce((n, t) => n + t.count, 0)
+    const qCorrect = list.reduce((n, t) => n + (stats[t.key]?.correct ?? 0), 0)
+    return { total, done, q, qCorrect }
+  }
+
+  function setKeys(keys, on) {
     setSelected((prev) => {
       const next = new Set(prev)
-      for (const k of keys) {
-        if (on) next.add(k)
-        else next.delete(k)
-      }
+      for (const k of keys) (on ? next.add(k) : next.delete(k))
       return next
     })
   }
 
-  function toggleOpen(id) {
-    setOpenNodes((prev) => {
-      const next = new Set(prev)
-      if (next.has(id)) next.delete(id)
-      else next.add(id)
-      return next
-    })
+  function go(next) {
+    setView(next)
+    setPartFilter('all')
+    setOpenChapters(new Set())
+    window.scrollTo({ top: 0, behavior: 'smooth' })
   }
 
   function startQuiz() {
@@ -79,14 +103,7 @@ export default function Home() {
       ? `${selectedTopics[0].chapterTitle} · ${selectedTopics[0].topicName}`
       : `${selectedTopics.length} topics (${selectedQuestionCount} questions)`
     navigate('/quiz', {
-      state: {
-        mode: 'quiz',
-        topicRefs: selectedTopics,
-        questionCount: n,
-        timerSeconds: timer,
-        scopeLabel: label,
-        isExam,
-      },
+      state: { mode: 'quiz', topicRefs: selectedTopics, questionCount: n, timerSeconds: timer, scopeLabel: label, isExam },
     })
   }
 
@@ -105,217 +122,307 @@ export default function Home() {
     })
   }
 
-  if (!manifest) {
-    return <div className="text-slate-500">Loading…</div>
-  }
+  // ----- data for the current view -----
+  const classNos = manifest.classes.map((c) => c.class)
+  const currentClass = view.cls != null ? manifest.classes.find((c) => c.class === view.cls) : null
+  const currentSubject = view.subject && currentClass
+    ? currentClass.subjects.find((s) => s.subject === view.subject)
+    : null
+  const currentTopics = currentSubject ? topics.filter((t) => t.classNo === view.cls && t.subject === view.subject) : []
+  const parts = currentSubject ? currentSubject.parts : []
+  const visibleParts = partFilter === 'all' ? parts : parts.filter((p) => p.vol === partFilter)
 
-  const doneTopics = topics.filter((t) => stats[t.key]?.complete).length
+  const totalDone = topics.filter((t) => stats[t.key]?.complete).length
 
-  return (
-    <div className="pb-40">
-      <h1 className="text-xl sm:text-2xl font-bold text-slate-900 mb-1">Class 6–12 · History & Political Science</h1>
-      <p className="text-sm sm:text-base text-slate-600 mb-1">
-        NCERT (pre-2020 editions), Hindi medium. Har topic ke {Math.round(COMPLETE_THRESHOLD * 100)}% se zyada sahi jawab = topic complete.
-      </p>
-      <p className="text-sm text-slate-500 mb-4">
-        {doneTopics}/{topics.length} topics complete · {manifest.totals.questions.toLocaleString('en-IN')} questions · {manifest.totals.chapters} chapters
-      </p>
-
-      <div className="flex flex-wrap gap-2 mb-4">
-        <Link to="/history" className="rounded-lg border border-slate-200 bg-white px-3 py-1.5 text-sm font-medium text-slate-700">📊 History</Link>
+  // ----- bottom bar -----
+  const bottomBar = (
+    <div className="fixed inset-x-0 bottom-0 z-20 border-t border-slate-200 bg-white/95 backdrop-blur">
+      <div className="mx-auto max-w-4xl px-3 py-2.5 sm:px-4 space-y-2">
+        <div className="text-sm font-medium text-slate-800">
+          {selectedTopics.length
+            ? `${selectedTopics.length} topic chune · ${selectedQuestionCount} sawal`
+            : 'Topic/chapter par tick lagao, phir quiz shuru karo'}
+        </div>
+        <div className="grid grid-cols-2 gap-2 text-sm sm:flex sm:flex-wrap sm:items-center">
+          <label className="col-span-2 flex items-center gap-2 sm:col-auto">
+            <input type="checkbox" className="h-5 w-5 accent-indigo-600" checked={isExam} onChange={(e) => setIsExam(e.target.checked)} />
+            Exam mode (end mein result)
+          </label>
+          <label className="flex items-center gap-2">
+            <span className="text-slate-600">Sawal</span>
+            <input
+              type="number"
+              inputMode="numeric"
+              min={1}
+              max={Math.max(1, selectedQuestionCount)}
+              value={count}
+              onChange={(e) => setCount(e.target.value)}
+              className="w-20 rounded-lg border border-slate-300 px-2 py-1.5"
+            />
+          </label>
+          <label className="flex items-center gap-2">
+            <span className="text-slate-600">Timer</span>
+            <select
+              value={timer ?? ''}
+              onChange={(e) => setTimer(e.target.value ? Number(e.target.value) : null)}
+              className="min-w-0 flex-1 rounded-lg border border-slate-300 px-2 py-1.5"
+            >
+              {TIMERS.map((t) => <option key={t.label} value={t.value ?? ''}>{t.label}</option>)}
+            </select>
+          </label>
+        </div>
         <button
           type="button"
-          disabled={!wrong.length}
-          onClick={startGalat}
-          className="rounded-lg border border-rose-200 bg-rose-50 px-3 py-1.5 text-sm font-medium text-rose-800 disabled:opacity-40"
+          disabled={!selectedTopics.length}
+          onClick={startQuiz}
+          className="w-full rounded-xl bg-indigo-600 py-3 text-base font-semibold text-white shadow disabled:opacity-40"
         >
-          ❌ Galat Notebook ({wrong.length})
+          Quiz shuru karo
         </button>
-      </div>
-
-      <div className="space-y-3">
-        {manifest.classes.map((cls) => {
-          const clsId = `c${cls.class}`
-          const clsTopics = topics.filter((t) => t.classNo === cls.class)
-          return (
-            <Node
-              key={clsId}
-              id={clsId}
-              open={openNodes.has(clsId)}
-              onToggle={() => toggleOpen(clsId)}
-              title={`Class ${cls.class}`}
-              keys={clsTopics.map((t) => t.key)}
-              selected={selected}
-              onCheck={toggleSet}
-              stats={stats}
-              total={clsTopics.length}
-              level={0}
-            >
-              {cls.subjects.map((subj) => {
-                const sId = `${clsId}-${subj.subject}`
-                const sTopics = clsTopics.filter((t) => t.subject === subj.subject)
-                return (
-                  <Node
-                    key={sId}
-                    id={sId}
-                    open={openNodes.has(sId)}
-                    onToggle={() => toggleOpen(sId)}
-                    title={subj.subject === 'History' ? 'इतिहास (History)' : 'राजनीति विज्ञान / नागरिक शास्त्र (Political Science)'}
-                    keys={sTopics.map((t) => t.key)}
-                    selected={selected}
-                    onCheck={toggleSet}
-                    stats={stats}
-                    total={sTopics.length}
-                    level={1}
-                  >
-                    {subj.parts.map((part) => {
-                      const pId = `${sId}-${part.vol}`
-                      const pTopics = sTopics.filter((t) => t.vol === part.vol)
-                      return (
-                        <Node
-                          key={pId}
-                          id={pId}
-                          open={openNodes.has(pId)}
-                          onToggle={() => toggleOpen(pId)}
-                          title={part.label}
-                          keys={pTopics.map((t) => t.key)}
-                          selected={selected}
-                          onCheck={toggleSet}
-                          stats={stats}
-                          total={pTopics.length}
-                          level={2}
-                        >
-                          {part.chapters.map((ch) => {
-                            const cId = `${pId}-${ch.no}`
-                            const cTopics = pTopics.filter((t) => t.file === ch.file)
-                            const cDone = cTopics.length > 0 && cTopics.every((t) => stats[t.key]?.complete)
-                            return (
-                              <Node
-                                key={cId}
-                                id={cId}
-                                open={openNodes.has(cId)}
-                                onToggle={() => toggleOpen(cId)}
-                                title={`${ch.no ? `अध्याय ${ch.no}: ` : ''}${ch.title}`}
-                                keys={cTopics.map((t) => t.key)}
-                                selected={selected}
-                                onCheck={toggleSet}
-                                stats={stats}
-                                total={cTopics.length}
-                                level={3}
-                                done={cDone}
-                                count={ch.count}
-                              >
-                                {cTopics.map((t) => {
-                                  const st = stats[t.key] ?? { correct: 0, total: t.count, complete: false }
-                                  return (
-                                    <label key={t.key} className="flex items-start gap-2 py-1.5 pl-4 cursor-pointer">
-                                      <input
-                                        type="checkbox"
-                                        className="mt-1"
-                                        checked={selected.has(t.key)}
-                                        onChange={(e) => toggleSet([t.key], e.target.checked)}
-                                      />
-                                      <span className="flex-1 min-w-0 text-sm text-slate-800">{t.topicName}</span>
-                                      <span className="text-xs text-slate-500 shrink-0">{t.count} प्र.</span>
-                                      <Badge complete={st.complete} correct={st.correct} total={st.total} />
-                                    </label>
-                                  )
-                                })}
-                              </Node>
-                            )
-                          })}
-                        </Node>
-                      )
-                    })}
-                  </Node>
-                )
-              })}
-            </Node>
-          )
-        })}
-      </div>
-
-      <div className="fixed bottom-0 inset-x-0 border-t border-slate-200 bg-white/95 backdrop-blur">
-        <div className="mx-auto max-w-4xl px-3 sm:px-4 py-3 space-y-2">
-          <div className="text-sm text-slate-700">
-            {selectedTopics.length
-              ? `${selectedTopics.length} topic chune · ${selectedQuestionCount} questions`
-              : 'Koi topic nahi chuna — chapter ya topic par tick lagao'}
-          </div>
-          <div className="flex flex-wrap items-center gap-2 text-sm">
-            <label className="flex items-center gap-1">
-              <input type="checkbox" checked={isExam} onChange={(e) => setIsExam(e.target.checked)} />
-              Exam mode (end mein hi result)
-            </label>
-            <label className="flex items-center gap-1">
-              Questions:
-              <input
-                type="number"
-                min={1}
-                max={Math.max(1, selectedQuestionCount)}
-                value={count}
-                onChange={(e) => setCount(e.target.value)}
-                className="w-20 rounded border border-slate-300 px-2 py-1"
-              />
-            </label>
-            <label className="flex items-center gap-1">
-              Timer:
-              <select
-                value={timer ?? ''}
-                onChange={(e) => setTimer(e.target.value ? Number(e.target.value) : null)}
-                className="rounded border border-slate-300 px-2 py-1"
-              >
-                {TIMERS.map((t) => <option key={t.label} value={t.value ?? ''}>{t.label}</option>)}
-              </select>
-            </label>
-          </div>
-          <button
-            type="button"
-            disabled={!selectedTopics.length}
-            onClick={startQuiz}
-            className="w-full rounded-lg bg-indigo-600 py-2.5 text-sm font-semibold text-white disabled:opacity-40"
-          >
-            Quiz shuru karo
-          </button>
-        </div>
       </div>
     </div>
   )
+
+  // ----- Level 1: class cards -----
+  if (view.level === 'classes') {
+    return (
+      <div className="pb-48">
+        <div className="mb-4">
+          <h1 className="text-2xl font-bold text-slate-900">Class chuno</h1>
+          <p className="mt-1 text-sm text-slate-600">
+            NCERT (pre-2020 editions) · Hindi medium · {totalDone}/{topics.length} topics complete
+          </p>
+        </div>
+
+        <div className="mb-4 flex gap-2">
+          <Link to="/history" className="flex-1 rounded-xl border border-slate-200 bg-white px-3 py-2.5 text-center text-sm font-medium text-slate-700 shadow-sm">📊 History</Link>
+          <button
+            type="button"
+            disabled={!wrong.length}
+            onClick={startGalat}
+            className="flex-1 rounded-xl border border-rose-200 bg-rose-50 px-3 py-2.5 text-sm font-medium text-rose-800 shadow-sm disabled:opacity-40"
+          >
+            ❌ Galat ({wrong.length})
+          </button>
+        </div>
+
+        <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-4">
+          {manifest.classes.map((cls) => {
+            const ct = topics.filter((t) => t.classNo === cls.class)
+            const s = summary(ct)
+            return (
+              <button
+                key={cls.class}
+                type="button"
+                onClick={() => go({ level: 'class', cls: cls.class })}
+                className="group rounded-2xl border border-slate-200 bg-white p-4 text-left shadow-sm transition hover:border-indigo-300 hover:shadow-md active:scale-[0.99]"
+              >
+                <div className="text-3xl font-extrabold text-indigo-700">{cls.class}</div>
+                <div className="text-base font-semibold text-slate-900">Class {cls.class}</div>
+                <div className="mt-1 text-xs text-slate-500">{s.q.toLocaleString('en-IN')} sawal · {s.total} topics</div>
+                <div className="mt-3"><ProgressBar done={s.done} total={s.total} /></div>
+                <div className="mt-1.5 text-xs text-slate-600">{s.done}/{s.total} complete</div>
+              </button>
+            )
+          })}
+        </div>
+
+        {bottomBar}
+      </div>
+    )
+  }
+
+  // ----- Level 2: subject cards for a class -----
+  if (view.level === 'class' && currentClass) {
+    const classTopics = topics.filter((t) => t.classNo === currentClass.class)
+    const cs = summary(classTopics)
+    const allKeys = classTopics.map((t) => t.key)
+    const selCount = allKeys.filter((k) => selected.has(k)).length
+    return (
+      <div className="pb-48">
+        <Header onBack={() => go({ level: 'classes' })} title={`Class ${currentClass.class}`} />
+        <div className="mb-4 flex items-center justify-between rounded-xl bg-white p-3 shadow-sm border border-slate-200">
+          <label className="flex items-center gap-2 text-sm font-medium text-slate-800">
+            <Checkbox
+              checked={selCount > 0 && selCount === allKeys.length}
+              indeterminate={selCount > 0 && selCount < allKeys.length}
+              onChange={(on) => setKeys(allKeys, on)}
+              label={`Select all Class ${currentClass.class}`}
+            />
+            Pura Class {currentClass.class} chuno
+          </label>
+          <span className="text-xs text-slate-500">{cs.done}/{cs.total} complete</span>
+        </div>
+
+        <div className="grid gap-3 sm:grid-cols-2">
+          {currentClass.subjects.map((subj) => {
+            const st = topics.filter((t) => t.classNo === currentClass.class && t.subject === subj.subject)
+            const s = summary(st)
+            const keys = st.map((t) => t.key)
+            const sel = keys.filter((k) => selected.has(k)).length
+            return (
+              <div key={subj.subject} className="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm">
+                <button type="button" onClick={() => go({ level: 'subject', cls: currentClass.class, subject: subj.subject })} className="w-full text-left">
+                  <div className="text-lg font-bold text-slate-900">{subj.subject}</div>
+                  <div className="text-sm text-slate-600">{SUBJECT_LABEL[subj.subject] ?? ''}</div>
+                  <div className="mt-1 text-xs text-slate-500">
+                    {subj.parts.length > 1 ? `${subj.parts.length} parts · ` : ''}{s.q.toLocaleString('en-IN')} sawal · {s.total} topics
+                  </div>
+                  <div className="mt-3"><ProgressBar done={s.done} total={s.total} /></div>
+                  <div className="mt-1.5 text-xs text-slate-600">{s.done}/{s.total} complete · tap karke chapters dekho →</div>
+                </button>
+                <label className="mt-3 flex items-center gap-2 border-t border-slate-100 pt-3 text-sm text-slate-700">
+                  <Checkbox
+                    checked={sel > 0 && sel === keys.length}
+                    indeterminate={sel > 0 && sel < keys.length}
+                    onChange={(on) => setKeys(keys, on)}
+                    label={`Select all ${subj.subject}`}
+                  />
+                  {subj.subject} ke saare topics chuno
+                </label>
+              </div>
+            )
+          })}
+        </div>
+        {bottomBar}
+      </div>
+    )
+  }
+
+  // ----- Level 3: chapters of a subject (with parts) -----
+  if (view.level === 'subject' && currentSubject) {
+    const ss = summary(currentTopics)
+    const subjKeys = currentTopics.map((t) => t.key)
+    const subjSel = subjKeys.filter((k) => selected.has(k)).length
+    return (
+      <div className="pb-48">
+        <Header
+          onBack={() => go({ level: 'class', cls: currentClass.class })}
+          title={`Class ${currentClass.class} · ${currentSubject.subject}`}
+          sub={SUBJECT_LABEL[currentSubject.subject]}
+        />
+
+        <div className="mb-3 flex items-center justify-between rounded-xl bg-white p-3 shadow-sm border border-slate-200">
+          <label className="flex items-center gap-2 text-sm font-medium text-slate-800">
+            <Checkbox
+              checked={subjSel > 0 && subjSel === subjKeys.length}
+              indeterminate={subjSel > 0 && subjSel < subjKeys.length}
+              onChange={(on) => setKeys(subjKeys, on)}
+              label="Select all in subject"
+            />
+            Is subject ke saare topics
+          </label>
+          <span className="text-xs text-slate-500">{ss.done}/{ss.total} complete</span>
+        </div>
+
+        {parts.length > 1 && (
+          <div className="mb-3 flex gap-2 overflow-x-auto pb-1">
+            {[{ vol: 'all', label: 'Sab parts' }, ...parts.map((p) => ({ vol: p.vol, label: p.label }))].map((p) => (
+              <button
+                key={p.vol}
+                type="button"
+                onClick={() => setPartFilter(p.vol)}
+                className={`shrink-0 rounded-full border px-3 py-1.5 text-sm ${partFilter === p.vol ? 'border-indigo-600 bg-indigo-600 text-white' : 'border-slate-300 bg-white text-slate-700'}`}
+              >
+                {p.label}
+              </button>
+            ))}
+          </div>
+        )}
+
+        <div className="space-y-3">
+          {visibleParts.map((part) => (
+            <div key={part.vol} className="space-y-2">
+              {parts.length > 1 && <div className="px-1 text-sm font-semibold text-indigo-800">{part.label}</div>}
+              {part.chapters.map((ch) => {
+                const ct = currentTopics.filter((t) => t.file === ch.file)
+                const cs = summary(ct)
+                const keys = ct.map((t) => t.key)
+                const sel = keys.filter((k) => selected.has(k)).length
+                const open = openChapters.has(ch.file)
+                return (
+                  <div key={ch.file} className="rounded-2xl border border-slate-200 bg-white shadow-sm">
+                    <div className="flex items-start gap-3 p-3 sm:p-4">
+                      <Checkbox
+                        className="mt-1"
+                        checked={sel > 0 && sel === keys.length}
+                        indeterminate={sel > 0 && sel < keys.length}
+                        onChange={(on) => setKeys(keys, on)}
+                        label={`Select chapter ${ch.title}`}
+                      />
+                      <button
+                        type="button"
+                        onClick={() => setOpenChapters((prev) => {
+                          const next = new Set(prev)
+                          next.has(ch.file) ? next.delete(ch.file) : next.add(ch.file)
+                          return next
+                        })}
+                        className="min-w-0 flex-1 text-left"
+                      >
+                        <div className="text-xs font-medium text-slate-500">
+                          {ch.no ? `अध्याय ${ch.no}` : 'प्रस्तावना'} · {cs.total} topics · {ch.count} sawal
+                        </div>
+                        <div className="text-base font-semibold leading-snug text-slate-900">{ch.title}</div>
+                        <div className="mt-2"><ProgressBar done={cs.done} total={cs.total} /></div>
+                        <div className="mt-1 text-xs text-slate-600">
+                          {cs.done}/{cs.total} complete {cs.done === cs.total && cs.total > 0 ? '· ✅ Ab padhne ki zarurat nahi' : ''}
+                        </div>
+                      </button>
+                      <button type="button" onClick={() => setOpenChapters((prev) => {
+                        const next = new Set(prev)
+                        next.has(ch.file) ? next.delete(ch.file) : next.add(ch.file)
+                        return next
+                      })} className="shrink-0 px-1 text-lg text-slate-500" aria-label="topics dikhao">
+                        {open ? '▴' : '▾'}
+                      </button>
+                    </div>
+
+                    {open && (
+                      <div className="border-t border-slate-100 px-3 pb-3 pt-2 sm:px-4">
+                        {ct.map((t) => {
+                          const st = stats[t.key] ?? { correct: 0, total: t.count, complete: false }
+                          return (
+                            <label key={t.key} className="flex cursor-pointer items-start gap-3 rounded-lg py-2.5 hover:bg-slate-50">
+                              <Checkbox
+                                className="mt-0.5"
+                                checked={selected.has(t.key)}
+                                onChange={(on) => setKeys([t.key], on)}
+                                label={`Select topic ${t.topicName}`}
+                              />
+                              <span className="min-w-0 flex-1">
+                                <span className="block text-sm leading-snug text-slate-800">{t.topicName}</span>
+                                <span className="mt-0.5 block text-xs text-slate-500">
+                                  {t.count} sawal · {st.correct}/{st.total} sahi
+                                  {st.complete && <span className="ml-2 font-medium text-emerald-700">✅ complete</span>}
+                                </span>
+                              </span>
+                            </label>
+                          )
+                        })}
+                      </div>
+                    )}
+                  </div>
+                )
+              })}
+            </div>
+          ))}
+        </div>
+        {bottomBar}
+      </div>
+    )
+  }
+
+  return null
 }
 
-/** One collapsible node of the tree, with a tri-state checkbox that selects all topics beneath it. */
-function Node({ id, open, onToggle, title, keys, selected, onCheck, stats, total, level, done, count, children }) {
-  const selCount = keys.filter((k) => selected.has(k)).length
-  const allSel = keys.length > 0 && selCount === keys.length
-  const someSel = selCount > 0 && !allSel
-  const correct = keys.reduce((n, k) => n + (stats[k]?.correct ?? 0), 0)
-  const qTotal = keys.reduce((n, k) => n + (stats[k]?.total ?? 0), 0)
-  const doneTopics = keys.filter((k) => stats[k]?.complete).length
-  const indent = ['pl-0', 'pl-3', 'pl-6', 'pl-4'][level] ?? ''
-  const ref = (el) => { if (el) el.indeterminate = someSel }
-  const isChapter = level === 3
+function Header({ onBack, title, sub }) {
   return (
-    <div className={`rounded-lg border border-slate-200 bg-white ${level === 0 ? 'shadow-sm' : ''}`}>
-      <div className={`flex items-center gap-2 px-3 py-2 ${indent}`}>
-        <input
-          ref={ref}
-          type="checkbox"
-          checked={allSel}
-          disabled={!keys.length}
-          onChange={(e) => onCheck(keys, e.target.checked)}
-          aria-label={`select ${title}`}
-        />
-        <button type="button" onClick={onToggle} className="flex-1 min-w-0 text-left">
-          <span className={`${level === 0 ? 'text-base font-semibold' : 'text-sm font-medium'} text-slate-900`}>
-            {open ? '▾' : '▸'} {title}
-          </span>
-          <span className="ml-2 text-xs text-slate-500">
-            {isChapter ? `${count ?? total} प्र.` : `${doneTopics}/${keys.length} topics`}
-          </span>
-        </button>
-        <Badge complete={done ?? (keys.length > 0 && doneTopics === keys.length)} correct={correct} total={qTotal} />
+    <div className="sticky top-14 z-10 -mx-3 mb-3 flex items-center gap-3 border-b border-slate-200 bg-slate-50/95 px-3 py-2.5 backdrop-blur sm:-mx-4 sm:px-4">
+      <button type="button" onClick={onBack} className="rounded-lg border border-slate-300 bg-white px-3 py-1.5 text-sm font-medium text-slate-700">← Wapas</button>
+      <div className="min-w-0">
+        <div className="truncate text-base font-bold text-slate-900">{title}</div>
+        {sub && <div className="truncate text-xs text-slate-500">{sub}</div>}
       </div>
-      {open && <div className="px-3 pb-2">{children}</div>}
     </div>
   )
 }

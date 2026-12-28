@@ -101,6 +101,58 @@ manifest.classes = [...classMap.values()].sort((a, b) => a.class - b.class);
 for (const c of manifest.classes) c.subjects.sort((a, b) => (a.subject < b.subject ? -1 : 1));
 fs.writeFileSync(path.join(OUT, 'manifest.json'), JSON.stringify(manifest, null, 1));
 
+// ---- Fixed Practice Sets: per class + subject, packed by WHOLE chapters into ~100-question sets.
+// A set stores question references only ({ file, ids }), never copies of the questions.
+const SET_SIZE = 100;
+fs.mkdirSync(path.join(OUT, 'sets'), { recursive: true });
+const setsIndex = [];
+const chapterQuestions = new Map(); // file -> questions (already written above)
+const questionsOf = (file) => {
+  if (!chapterQuestions.has(file)) chapterQuestions.set(file, readJson(path.join(OUT, file)).questions);
+  return chapterQuestions.get(file);
+};
+for (const cls of manifest.classes) {
+  for (const subj of cls.subjects) {
+    const chapters = subj.parts.flatMap((p) => p.chapters.map((c) => ({ ...c, part: p.part })))
+      .sort((a, b) => (a.part === b.part ? a.no - b.no : a.part < b.part ? -1 : 1));
+    const groups = [];
+    let cur = [];
+    let curN = 0;
+    for (const ch of chapters) {
+      if (curN > 0 && curN + ch.count > SET_SIZE) { groups.push(cur); cur = []; curN = 0; }
+      cur.push(ch);
+      curN += ch.count;
+    }
+    if (cur.length) groups.push(cur);
+    const subjSlug = subj.subject.toLowerCase().replace(/\s+/g, '-');
+    groups.forEach((g, i) => {
+      const number = i + 1;
+      const slug = `class${cls.class}-${subjSlug}-${String(number).padStart(2, '0')}`;
+      const refs = g.map((ch) => ({
+        file: ch.file,
+        chapter: ch.title,
+        ids: questionsOf(ch.file).map((q) => q.id),
+      }));
+      const count = refs.reduce((n, r) => n + r.ids.length, 0);
+      const label = `Class ${cls.class} · ${subj.subject} · Set ${number}`;
+      fs.writeFileSync(path.join(OUT, 'sets', `${slug}.json`), JSON.stringify({ slug, label, count, refs }));
+      setsIndex.push({
+        slug,
+        class: cls.class,
+        subject: subj.subject,
+        number,
+        label,
+        count,
+        chapters: g.map((ch) => ch.title),
+        file: `sets/${slug}.json`,
+      });
+    });
+  }
+}
+fs.writeFileSync(path.join(OUT, 'sets', 'index.json'), JSON.stringify(setsIndex));
+manifest.totals.sets = setsIndex.length;
+fs.writeFileSync(path.join(OUT, 'manifest.json'), JSON.stringify(manifest, null, 1));
+
 console.log(`Built ${manifest.totals.questions} questions in ${manifest.totals.chapters} chapters, ${manifest.totals.topics} topics -> public/questions`);
 if (issues.length) {
   console.error(`${issues.length} validation issues:`);
