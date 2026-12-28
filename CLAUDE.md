@@ -35,14 +35,17 @@ Quiz scopes: single topic, chapter, part, subject, or class.
 - Each level shows a progress bar and a "✅ Ab padhne ki zarurat nahi" badge when complete.
 - Galat Notebook: every wrong answer is kept; "sirf galat dobara" mode.
 
-## Data pipeline (status: drafts done, build script NOT yet written)
+## Data pipeline (status: drafts done, build done, picker UI done)
 1. TOC done: `data-src/toc/<vol>.json` for all 19 volumes (chapter list, PDF page ranges). Volume list: `data-src/volumes.json`. `c08_hist_part2` is a duplicate of `c08_hist_part1` (91.6% same text) and is skipped for questions.
 2. Question drafts: `data-src/q/<vol>/ch<NN>.json` (ch00 = prelims/preamble, only where teaching content). Written by agents from page images per `data-src/Q_TASK.md`; never written into `public/`.
    - Status (last update): ALL 153 chapters generated (`data-src/jobs.json` lists them; all `out` paths exist). Total 28,556 questions across 18 volumes.
    - Validator: `node data-src/validate.mjs` (JSON, dup ids, dup stems, bad options, option references in explanations, correct-option-longest, bad correctIndex). Last run: 28,556 questions, 0 dup ids, 0 dup stems, 0 bad option sets, 0 option-letter references. Fix pass done: all 908 "correct option is longest" flags and the 1 missing correctIndex (c09_ps_main ch00 q21) were fixed (data-src/fix/). Last run: 28,556 questions, 0 issues. Answer positions 25.2/25.1/25.0/24.8%.
-3. TODO: `scripts/build-questions.mjs` — merge `data-src/q` into `public/questions/` (per-topic files + manifest + all-questions), enforce answer-position balance and longest-option rule.
-4. TODO: accuracy audit of each chapter against page images (like quiz-ITI audit).
-5. TODO: Hierarchy/picker UI (Class → Subject → Part → Chapter → Topic) and progress logic in `src/`.
+3. DONE: `node scripts/build-questions.mjs` → `public/questions/manifest.json` (Class→Subject→Part→Chapter→Topic tree) + `public/questions/<vol>/chNN.json` (one file per chapter). Validates and exits non-zero on problems. No all-questions.json (28 MB; app loads per chapter).
+4. Sample audit DONE: 8 questions per chapter (1,356 total) checked against page images; 43 fixes applied (`data-src/audit/done/`, applier `data-src/audit/apply_audit.mjs`). Full 28,556-question audit NOT done.
+5. DONE: picker UI (`src/pages/Home.jsx`): tree with checkboxes at class/subject/part/chapter/topic; Learning or Exam mode; question count; timer; progress badges.
+   - Progress (`src/lib/progress.js`): topic complete when ≥80% of its questions are answered correctly in the latest attempts; roll-up to chapter/part/subject/class.
+   - Galat Notebook: wrong answers from history, quiz mode `galat`.
+   - Data loader: `src/data/questionBank.js` (manifest + per-chapter fetch).
 
 Known source issues (do not ask questions from these): printed misprints noted by agents — c11 History Watt patent year 1871 (1781?), Persian newspapers 1882 (1822?), c07 History Timur death year, c08 Civics Hindu literacy 63, c11 PS Part 2 Sarkaria 1998, c08 Civics ₹300/₹600 vs ₹400/₹900 margin figures.
 

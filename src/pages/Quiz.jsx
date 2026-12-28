@@ -3,13 +3,10 @@ import { useLocation, useNavigate } from 'react-router-dom'
 import {
   loadQuestionsForTopics,
   shuffleQuestionOptions,
-  reshufflePracticeSetQuestionsForRetry,
-  loadUnitPracticeSet,
-  prepareFixedQuizQuestions,
+  sampleQuestions,
 } from '../data/questionBank'
-import { buildPracticeSetQuestions } from '../data/practiceSets'
 import { sampleSeenAware, markSeen } from '../db/seenTracker'
-import { saveAttempt, getAttemptById } from '../db/historyService'
+import { saveAttempt } from '../db/historyService'
 import Timer from '../components/Timer.jsx'
 import BackButton from '../components/BackButton.jsx'
 
@@ -32,26 +29,15 @@ export default function Quiz() {
     async function load() {
       let prepared
 
-      // For practice set retry: load previous questions and reshuffle them
-      if (state.mode === 'practiceset' && state.previousAttemptId) {
-        const previousAttempt = await getAttemptById(state.previousAttemptId)
-        if (cancelled || !previousAttempt) return
-        // Keep original question data but reshuffle order and options
-        prepared = reshufflePracticeSetQuestionsForRetry(previousAttempt.questions)
-      } else if (state.mode === 'practiceset') {
-        // Fixed practice set: same 100 questions every time this set number is opened.
-        prepared = await buildPracticeSetQuestions(state.setNumber)
-        if (cancelled) return
-      } else if (state.mode === 'unitpracticeset') {
-        // Fixed unit practice set: same questions every time this unit's set is opened.
-        const setData = await loadUnitPracticeSet(state.unitId, state.unitSetNumber)
-        if (cancelled) return
-        prepared = prepareFixedQuizQuestions(setData.questions)
+      if (state.mode === 'galat') {
+        // Galat Notebook: the learner's wrong questions (from history snapshots), reshuffled.
+        const pool = state.pool ?? []
+        prepared = sampleQuestions(pool, state.questionCount).map(shuffleQuestionOptions)
       } else {
-        // For new quizzes: load pool, avoid repeating already-seen questions for this exact scope
-        const pool = await loadQuestionsForTopics(state.topicRefs)
+        // Normal quiz: load the selected topics, avoid repeating already-seen questions for this scope.
+        const pool = await loadQuestionsForTopics(state.topicRefs ?? [])
         if (cancelled) return
-        const { questions: sampled, scopeKey } = await sampleSeenAware(pool, state.mode, state.topicRefs, state.questionCount)
+        const { questions: sampled, scopeKey } = await sampleSeenAware(pool, 'quiz', state.topicRefs, state.questionCount)
         if (cancelled) return
         scopeKeyRef.current = scopeKey
         prepared = sampled.map(shuffleQuestionOptions)

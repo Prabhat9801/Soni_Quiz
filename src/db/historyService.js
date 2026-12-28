@@ -78,3 +78,11 @@ export async function getAttemptById(id) {
     retryConfig: JSON.parse(row.retry_config_json),
   }
 }
+
+/** All attempts WITH their question snapshots (used for progress and Galat Notebook). Oldest first. */
+export async function getAttemptsWithQuestions() {
+  const rows = await queryAll(
+    `SELECT id, timestamp, questions_json FROM attempts ORDER BY timestamp ASC`
+  )
+  return rows.map((r) => ({ id: r.id, timestamp: r.timestamp, questions: JSON.parse(r.questions_json) }))
+}

@@ -21,10 +21,9 @@ async function saveAll(data) {
  * Returns null for practiceset/unknown modes (not tracked).
  */
 export function buildScopeKey(mode, topicRefs) {
-  if (mode !== 'topic' && mode !== 'unit' && mode !== 'multiunit' && mode !== 'custom') return null
-  const idField = mode === 'unit' || mode === 'multiunit' ? 'unitId' : 'topicId'
-  const ids = [...new Set((topicRefs ?? []).map((r) => r[idField]))].sort()
-  return `${mode}::${ids.join(',')}`
+  if (mode !== 'quiz') return null
+  const ids = [...new Set((topicRefs ?? []).map((r) => r.key))].sort()
+  return `quiz::${ids.join(',')}`
 }
 
 /**
