@@ -67,7 +67,14 @@ npm run build    # production build -> dist/
 - Commit messages end with the Co-Authored-By line from the session instructions.
 - Remote: `https://github.com/Prabhat9801/Soni_Quiz`.
 
-## Practice Sets (done)
-- Built by `scripts/build-questions.mjs` into `public/questions/sets/` (index.json + one file per set). A set = ~100 questions, packed by whole chapters per class+subject; stores question refs only.
-- UI: `/practice-sets` (`src/pages/PracticeSets.jsx`): Worksheet PDF and Answer-key PDF per set (`src/pdf/practiceSetPdf.js`), start in exam mode (quiz mode `fixedset`).
-- Retry from History/Review reuses `setSlug` from the saved retry config.
+## Practice Sets (done, class-wise)
+- Built by `scripts/build-questions.mjs` into `public/questions/sets/` (index.json + one file per set; sets store question refs only).
+- Total **151 sets**, per class: 6→21, 7→20, 8→20, 9→11, 10→14, 11→32, 12→33.
+- Packing rule: a set = up to 100 questions, made of WHOLE chapters (a chapter is never split). A chapter bigger than 100 becomes its own set (so some sets are 100+). Sets may mix subjects of the same class only when chapters fit; currently only 2 sets mix subjects, because most chapters are 100+ questions. If mixing or exact 100 is wanted, the user must decide to split chapters.
+- UI: `/practice-sets` (`src/pages/PracticeSets.jsx`), grouped by class. Worksheet PDF and Answer-key PDF per set (`src/pdf/practiceSetPdf.js`). Start = quiz mode `fixedset`, exam mode.
+- Retry from History/Review reuses `setSlug` from the saved retry config; the Review label says "same questions, shuffled" for fixedset.
+
+## Branches
+- `feature/soni-quiz-v1` is the working branch (includes the class-wise sets, picker, progress, Galat, clear-selection button).
+- `feature/soni-quiz-v2` was created from the same work and is kept as it is; do not change it unless the user asks.
+- Never merge to `main` without the user asking.
