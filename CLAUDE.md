@@ -66,3 +66,8 @@ npm run build    # production build -> dist/
 - Work on a feature branch; **never merge to `main`** and never push to `main` unless the user says so.
 - Commit messages end with the Co-Authored-By line from the session instructions.
 - Remote: `https://github.com/Prabhat9801/Soni_Quiz`.
+
+## Practice Sets (done)
+- Built by `scripts/build-questions.mjs` into `public/questions/sets/` (index.json + one file per set). A set = ~100 questions, packed by whole chapters per class+subject; stores question refs only.
+- UI: `/practice-sets` (`src/pages/PracticeSets.jsx`): Worksheet PDF and Answer-key PDF per set (`src/pdf/practiceSetPdf.js`), start in exam mode (quiz mode `fixedset`).
+- Retry from History/Review reuses `setSlug` from the saved retry config.

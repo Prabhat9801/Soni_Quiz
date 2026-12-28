@@ -84,6 +84,35 @@ export async function loadQuestionsForTopics(topicRefs) {
   return groups.flat()
 }
 
+let setsIndexPromise = null
+/** Index of all fixed practice sets (built by scripts/build-questions.mjs). */
+export function loadSetsIndex() {
+  if (!setsIndexPromise) {
+    setsIndexPromise = fetch(qurl('/questions/sets/index.json')).then((r) => r.json())
+  }
+  return setsIndexPromise
+}
+
+/**
+ * Loads one fixed practice set as a list of questions, in the set's fixed order.
+ * Each question gets the same topic/chapter labels as loadQuestionsForTopics (used by Review and PDFs).
+ */
+export async function loadFixedSet(slug) {
+  const set = await fetch(qurl(`/questions/sets/${slug}.json`)).then((r) => r.json())
+  const out = []
+  for (const ref of set.refs) {
+    const chapter = await loadChapter(ref.file)
+    const byId = new Map(chapter.questions.map((q) => [q.id, q]))
+    const topicName = new Map(chapter.topics.map((t) => [t.id, t.title]))
+    for (const id of ref.ids) {
+      const q = byId.get(id)
+      if (!q) continue
+      out.push({ ...q, unitName: `${ref.chapter}`, topicName: topicName.get(q.topic) ?? '' })
+    }
+  }
+  return { label: set.label, questions: out }
+}
+
 /** Fetches the full chapter JSON (used for Chapter view and progress counts). */
 export function loadChapterFile(file) {
   return loadChapter(file)

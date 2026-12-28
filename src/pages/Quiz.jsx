@@ -4,6 +4,7 @@ import {
   loadQuestionsForTopics,
   shuffleQuestionOptions,
   sampleQuestions,
+  loadFixedSet,
 } from '../data/questionBank'
 import { sampleSeenAware, markSeen } from '../db/seenTracker'
 import { saveAttempt } from '../db/historyService'
@@ -29,7 +30,12 @@ export default function Quiz() {
     async function load() {
       let prepared
 
-      if (state.mode === 'galat') {
+      if (state.mode === 'fixedset') {
+        // Fixed practice set: same questions every time, order and options reshuffled per run.
+        const { questions: all } = await loadFixedSet(state.setSlug)
+        if (cancelled) return
+        prepared = sampleQuestions(all, all.length).map(shuffleQuestionOptions)
+      } else if (state.mode === 'galat') {
         // Galat Notebook: the learner's wrong questions (from history snapshots), reshuffled.
         const pool = state.pool ?? []
         prepared = sampleQuestions(pool, state.questionCount).map(shuffleQuestionOptions)
@@ -155,6 +161,7 @@ export default function Quiz() {
       unitSetNumber: state.unitSetNumber,
       // Galat Notebook has no topic refs: keep its wrong-question pool so Retry can rebuild it.
       pool: state.mode === 'galat' ? state.pool : undefined,
+      setSlug: state.mode === 'fixedset' ? state.setSlug : undefined,
     }
 
     const id = await saveAttempt({

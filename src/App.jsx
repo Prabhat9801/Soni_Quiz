@@ -1,5 +1,6 @@
 import { Routes, Route, Link } from 'react-router-dom'
 import Home from './pages/Home.jsx'
+import PracticeSets from './pages/PracticeSets.jsx'
 import Quiz from './pages/Quiz.jsx'
 import Review from './pages/Review.jsx'
 import History from './pages/History.jsx'
@@ -24,6 +25,7 @@ function App() {
       <main className="mx-auto max-w-4xl px-3 sm:px-4 py-4 sm:py-6">
         <Routes>
           <Route path="/" element={<Home />} />
+          <Route path="/practice-sets" element={<PracticeSets />} />
           <Route path="/quiz" element={<Quiz />} />
           <Route path="/review/:id" element={<Review />} />
           <Route path="/history" element={<History />} />

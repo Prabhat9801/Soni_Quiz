@@ -195,6 +195,7 @@ export default function Home() {
         </div>
 
         <div className="mb-4 flex gap-2">
+          <Link to="/practice-sets" className="flex-1 rounded-xl border border-indigo-200 bg-indigo-50 px-3 py-2.5 text-center text-sm font-medium text-indigo-800 shadow-sm">📝 Practice Sets</Link>
           <Link to="/history" className="flex-1 rounded-xl border border-slate-200 bg-white px-3 py-2.5 text-center text-sm font-medium text-slate-700 shadow-sm">📊 History</Link>
           <button
             type="button"
