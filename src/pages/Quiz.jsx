@@ -153,6 +153,8 @@ export default function Quiz() {
       setNumber: state.setNumber,
       unitId: state.unitId,
       unitSetNumber: state.unitSetNumber,
+      // Galat Notebook has no topic refs: keep its wrong-question pool so Retry can rebuild it.
+      pool: state.mode === 'galat' ? state.pool : undefined,
     }
 
     const id = await saveAttempt({
