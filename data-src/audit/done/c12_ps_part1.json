@@ -1,0 +1,24 @@
+{
+ "vol": "c12_ps_part1",
+ "checked": 81,
+ "issues": [
+  {
+   "id": "c12_ps_part1_ch09_t07_q19",
+   "verdict": "BAD_OPTIONS",
+   "book_page": 135,
+   "note": "Two distractors are near-identical (Indian government annual grant), leaving effectively three choices; keyed answer is correct.",
+   "correctIndex": 3,
+   "fix": {
+    "question": "मुंबई प्रतिरोध 2004 ने विश्व सामाजिक मंच की किस निर्भरता को उजागर किया?",
+    "options": [
+     "भारत सरकार से हर साल मिलने वाले विशेष अनुदान पर",
+     "संयुक्त राष्ट्रसंघ से मिलने वाली सैनिक सहायता पर",
+     "आम जनता से हर साल इकट्ठा किए गए छोटे चंदे पर",
+     "साम्राज्यवादी देशों और बड़े व्यापार के धन पर"
+    ],
+    "correctIndex": 3,
+    "explanation": "मुंबई प्रतिरोध ने मंच के अलोकतांत्रिक तौर-तरीकों तथा साम्राज्यवादी देशों और बड़े व्यापार के धन पर उसकी निर्भरता को उजागर किया।"
+   }
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "vol": "c10_hist_main",
+ "checked": 53,
+ "issues": [
+  {
+   "id": "c10_hist_main_ch02_t04_q10",
+   "verdict": "EXPLANATION_WRONG",
+   "book_page": 32,
+   "note": "Book p.32: at the September 1920 Calcutta session Gandhiji had already convinced other leaders to start Non-Cooperation; explanation says he only began persuading them there.",
+   "correctIndex": 0,
+   "fix": {
+    "question": "कांग्रेस में असहयोग कार्यक्रम पर स्वीकृति की मोहर कब और कहाँ लगी?",
+    "options": [
+     "दिसंबर 1920, नागपुर अधिवेशन",
+     "सितंबर 1920, कलकत्ता अधिवेशन",
+     "दिसंबर 1919, अमृतसर अधिवेशन",
+     "जनवरी 1921, बंबई अधिवेशन"
+    ],
+    "correctIndex": 0,
+    "explanation": "सितंबर 1920 के कलकत्ता अधिवेशन में गांधीजी ने दूसरे नेताओं को असहयोग आंदोलन के लिए राज़ी कर लिया था। इसके बाद भी खींचतान चलती रही और आख़िरकार दिसंबर 1920 के नागपुर अधिवेशन में समझौता होकर कार्यक्रम पर स्वीकृति की मोहर लगी।"
+   }
+  },
+  {
+   "id": "c10_hist_main_ch02_t06_q18",
+   "verdict": "BAD_OPTIONS",
+   "book_page": 36,
+   "note": "Options 0 and 2 are near duplicates and the keyed option reads 'all of these works', which is garbled.",
+   "correctIndex": 1,
+   "fix": {
+    "question": "अंग्रेज़ सरकार के वन प्रतिबंधों के कारण पहाड़ के लोग जंगलों में कौन-से काम नहीं कर सकते थे?",
+    "options": [
+     "खेती करना, शिकार खेलना और मछलियाँ पकड़ना",
+     "मवेशी चराना, लकड़ी लेना और फल बीनना",
+     "घर बनाना, व्यापार करना और त्योहार मनाना",
+     "सूत कातना, नमक बनाना और कपड़े की बुनाई करना"
+    ],
+    "correctIndex": 1,
+    "explanation": "सरकार ने बड़े जंगलों में लोगों के दाख़िल होने पर पाबंदी लगा दी थी, इसलिए वे न मवेशी चरा सकते थे, न जलावन के लिए लकड़ी ले सकते थे और न फल बीन सकते थे।"
+   }
+  }
+ ]
+}

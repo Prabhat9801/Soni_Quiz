@@ -1,0 +1,42 @@
+{
+ "vol": "c09_ps_main",
+ "checked": 56,
+ "issues": [
+  {
+   "id": "c09_ps_main_ch01_t10_q05",
+   "verdict": "BAD_OPTIONS",
+   "book_page": 11,
+   "note": "Keyed answer is correct, but distractors 0 and 1 are near-duplicates (differ only by the word for \"rapid economic\"); distractor 1 replaced.",
+   "correctIndex": null,
+   "fix": {
+    "question": "जेनी के अनुसार लोकतंत्र का मतलब क्या है?",
+    "options": [
+     "अनुशासन, स्थिरता, ईमानदारी और तेज़ आर्थिक विकास",
+     "समानता, स्वतंत्रता, भाईचारा और न्याय",
+     "राजशाही, तानाशाही, सेना और युद्ध",
+     "अराजकता, अस्थिरता, भ्रष्टाचार और दिखावा"
+    ],
+    "correctIndex": 3,
+    "explanation": "जेनी ने कहा कि लोकतंत्र का मतलब अराजकता, अस्थिरता, भ्रष्टाचार और दिखावा है, और राजनेता आपस में लड़ते रहते हैं।"
+   }
+  },
+  {
+   "id": "c09_ps_main_ch05_t16_q19",
+   "verdict": "BAD_OPTIONS",
+   "book_page": 96,
+   "note": "Keyed answer is correct, but distractors 1 and 2 are near-duplicates of each other; distractor 2 replaced.",
+   "correctIndex": null,
+   "fix": {
+    "question": "शब्दावली के अनुसार \"जातीय समूह\" क्या है?",
+    "options": [
+     "एक मूल वंश वाले, संस्कृति, विश्वास और इतिहास की स्मृतियों से जुड़े लोग",
+     "एक ही राजनीतिक दल को लगातार वोट देने वाले अलग-अलग वंशों और इलाकों के मतदाता",
+     "एक ही पेशे में काम करने वाले अलग-अलग वंशों के लोग",
+     "एक ही शहर में कुछ समय के लिए साथ रहने वाले विदेशी पर्यटक"
+    ],
+    "correctIndex": 0,
+    "explanation": "जातीय समूह के लोग एक मूल या सम्यक वंश के होते हैं और सांस्कृतिक आचरणों, धार्मिक विश्वासों व ऐतिहासिक स्मृतियों से जुड़े होते हैं।"
+   }
+  }
+ ]
+}
